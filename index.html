@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahbubur Rahman Musa — Student Developer, Dhaka</title>
+<meta name="description" content="Portfolio of Mahbubur Rahman Musa — HSC 2027 Science student at Dhaka College. Self-taught developer building fast, useful tools for students, halls and his hometown.">
+<meta name="author" content="Mahbubur Rahman Musa">
+<meta name="theme-color" content="#0a0a0c">
+<meta name="color-scheme" content="dark light">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mahbubur Rahman Musa — Student Developer">
+<meta property="og:description" content="I build small, useful things for the people around me — study tools, community portals and quiet experiments. Then I ship them.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mahbubur Rahman Musa — Student Developer">
+<meta name="twitter:description" content="HSC 2027 Science student at Dhaka College. Self-taught developer. I ship small, useful things.">
+<meta name="twitter:image" content="og-image.png">
+<link rel="canonical" href="https://musa965.github.io/my-own-project/">
+
+<!-- ============================================================
+     STRUCTURED DATA
+     Helps Google show the right name, school and links.
+     Edit the fields below if anything changes — nothing else uses them.
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mahbubur Rahman Musa",
+  "alternateName": "Musa",
+  "url": "https://musa965.github.io/my-own-project/",
+  "image": "https://musa965.github.io/my-own-project/portrait.webp",
+  "jobTitle": "Student Developer",
+  "description": "HSC 2027 Science student at Dhaka College and self-taught web developer building free tools for students, halls and his hometown.",
+  "email": "mailto:mahbuburrahmanmusa99@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dhaka",
+    "addressCountry": "BD"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Dhaka College" },
+    { "@type": "EducationalOrganization", "name": "Jhalokhati N.S. Kamil Madrasah" }
+  ],
+  "knowsAbout": ["Web development", "HTML", "CSS", "JavaScript", "AI tools", "Prompt engineering"],
+  "sameAs": [
+    "https://github.com/musa965",
+    "https://www.linkedin.com/in/mahbubur-rahman-musa-40084344b/",
+    "https://www.facebook.com/share/1Hy5Lds5ZX/",
+    "https://www.instagram.com/musamahbubur99"
+  ]
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- Favicon slot: drop a square PNG named favicon.png next to this file and it wins over the SVG mark. -->
+<link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=Anek+Bangla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="Musa — back to top">
+      <!-- Avatar: swap portrait.webp for anything square and it will fit itself. -->
+      <img class="brand-avatar" src="avatar.webp" alt="Mahbubur Rahman Musa" width="42" height="42" loading="eager" decoding="async">
+      <span class="brand-text">musa<span class="accent">.</span><small>PORTFOLIO — 2026</small></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#about" data-nav data-i18n="nav.about">About</a>
+      <a href="#education" data-nav data-i18n="nav.education">Education</a>
+      <a href="#projects" data-nav data-i18n="nav.projects">Work</a>
+      <a href="#awards" data-nav data-i18n="nav.awards">Awards</a>
+      <a href="#moments" data-nav data-i18n="nav.moments">Moments</a>
+      <a href="#contact" data-nav data-i18n="nav.contact">Contact</a>
+      <a class="nav-ext" href="certificates.html" data-i18n="nav.certs">Certificates ↗</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="bn">বাংলা</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to light theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true"></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-label="Open menu" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6.5" x2="21" y2="6.5"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17.5" x2="21" y2="17.5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="top">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-watermark" aria-hidden="true">MUSA</div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">
+        <span class="pulse" aria-hidden="true"></span>
+        <span data-i18n="hero.status">Open to opportunities</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span id="clock">Dhaka · --:--</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line" data-i18n="hero.name1">Mahbubur</span>
+        <span class="line"><span data-i18n="hero.name2">Rahman</span> <em data-i18n="hero.name3">Musa</em></span>
+      </h1>
+      <p class="hero-lead" data-i18n="hero.lead">I build small, useful things for the people around me — study tools, community portals and quiet experiments. Then I ship them.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">
+          <span data-i18n="hero.cta1">Explore the work</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a class="btn" href="#cv">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-i18n="hero.cta2">Two CVs</span>
+        </a>
+        <a class="btn" href="certificates.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></svg>
+          <span data-i18n="hero.cta3">Credentials</span>
+        </a>
+      </div>
+      <div class="hero-meta">
+        <span data-i18n="hero.meta1">HSC 2027 · Science</span>
+        <span data-i18n="hero.meta2">International Hall, Room 328</span>
+        <span data-i18n="hero.meta3">Bangla · English</span>
+      </div>
+    </div>
+
+    <div class="hero-side">
+      <div class="portrait-wrap">
+        <svg class="portrait-ring" viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <path id="ringPath" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/>
+          </defs>
+          <text><textPath href="#ringPath">MAHBUBUR RAHMAN MUSA · STUDENT DEVELOPER · DHAKA · PORTFOLIO 2026 · </textPath></text>
+        </svg>
+        <div class="portrait">
+          <img src="portrait.webp"
+               alt="Portrait of Mahbubur Rahman Musa" width="820" height="820" fetchpriority="high"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,var(--surface-2),var(--surface))'">
+        </div>
+        <span class="p-chip c1"><b>GPA 5.00</b> · Dakhil</span>
+        <span class="p-chip c2"><b>28</b> certificates</span>
+        <span class="p-chip c3"><b>3</b> live products</span>
+      </div>
+
+      <!-- Social icons live here, right under the portrait. No phone numbers in text. -->
+      <div class="hero-social" aria-label="Social links">
+        <a class="soc" href="https://github.com/musa965" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.7 6.4 7a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+        </a>
+        <a class="soc" href="https://www.instagram.com/musamahbubur99" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a class="soc" href="https://www.facebook.com/share/1Hy5Lds5ZX/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg>
+        </a>
+        <a class="soc" href="https://www.linkedin.com/in/mahbubur-rahman-musa-40084344b" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a class="soc" href="https://wa.me/8801737844314" target="_blank" rel="noopener" aria-label="Message me on WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 9.5c0 3 2 5 5 5 .7 0 1.2-.6 1.2-1.2 0-.4-1.4-1.2-1.8-1.2-.5 0-.7.9-1.2.9-1 0-2.2-1.2-2.2-2.2 0-.5.9-.7.9-1.2 0-.4-.8-1.8-1.2-1.8-.6 0-1.2.5-1.2 1.2z"/></svg>
+        </a>
+        <a class="soc" href="https://t.me/+8801892737488" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.8 11c-.9.3-.9 1.5 0 1.8l4.6 1.5 1.7 5.2c.3.9 1.4 1 1.9.3l2.5-2.9 4.6 3.4c.7.5 1.7.1 1.9-.7l3-14.4c.2-.9-.8-1.6-1.6-1.2z"/><path d="m7.4 14.3 10.9-7.6-8.6 8.9"/></svg>
+        </a>
+        <a class="soc" href="mailto:mahbuburrahmanmusa99@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        </a>
+        <!-- Discord: paste the invite/profile URL here and remove this comment when ready. -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TICKER ==================== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-group">
+      <span data-i18n="tick.1">Dhaka College</span><i>·</i>
+      <span data-i18n="tick.2">HSC 2027 · Science</span><i>·</i>
+      <span data-i18n="tick.3">28 certificates &amp; crests</span><i>·</i>
+      <span data-i18n="tick.4">7 clubs</span><i>·</i>
+      <span data-i18n="tick.5">3 live projects</span><i>·</i>
+      <span data-i18n="tick.6">Self-taught</span><i>·</i>
+      <span data-i18n="tick.7">Built in Dhaka</span><i>·</i>
+    </div>
+    <div class="ticker-group">
+      <span data-dup="tick.1">Dhaka College</span><i>·</i>
+      <span data-dup="tick.2">HSC 2027 · Science</span><i>·</i>
+      <span data-dup="tick.3">28 certificates &amp; crests</span><i>·</i>
+      <span data-dup="tick.4">7 clubs</span><i>·</i>
+      <span data-dup="tick.5">3 live projects</span><i>·</i>
+      <span data-dup="tick.6">Self-taught</span><i>·</i>
+      <span data-dup="tick.7">Built in Dhaka</span><i>·</i>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== STATS ==================== -->
+<div class="container">
+  <div class="stats">
+    <div class="stat"><b data-count="5.00" data-decimals="2">5.00</b><span data-i18n="stats.1">Dakhil GPA · 2025</span></div>
+    <div class="stat"><b data-count="28">28</b><span data-i18n="stats.2">Certificates &amp; crests</span></div>
+    <div class="stat"><b data-count="3">3</b><span data-i18n="stats.3">Live products</span></div>
+    <div class="stat"><b data-count="7">7</b><span data-i18n="stats.4">Clubs &amp; societies</span></div>
+  </div>
+</div>
+
+<!-- ==================== CV LIBRARY ====================
+     Two CVs, each with its own view / print / download.
+     To replace a CV: overwrite cv-ats.pdf or cv-detailed.pdf.
+     The HTML previews are cv.html and cv2.html.
+     ==================================================== -->
+<section class="cv-strip" id="cv">
+  <div class="container">
+    <div class="cv-head" data-reveal>
+      <div class="kicker" data-i18n="cv.kicker">Two CVs · one record</div>
+      <p data-i18n="cv.note">A one-page ATS version for application portals, and a detailed version for people who want the whole story. Each one opens, prints and downloads on its own.</p>
+    </div>
+
+    <div class="cv-cards">
+      <article class="cv-card" data-reveal>
+        <span class="cv-tag" data-i18n="cv.a.tag">Master CV · ATS · one page</span>
+        <h3 data-i18n="cv.a.name">Applicant Tracking CV</h3>
+        <p data-i18n="cv.a.desc">The master CV — plain text, single page, no columns. Built to pass automated screening before a human ever opens it.</p>
+        <div class="cv-actions">
+          <a class="cv-btn solid" href="cv.html" data-i18n="cv.view">View</a>
+          <a class="cv-btn" href="cv-ats.pdf" download data-i18n="cv.dl">Download PDF</a>
+          <a class="cv-btn" href="cv-ats.pdf" target="_blank" rel="noopener" data-i18n="cv.print">Print</a>
+        </div>
+      </article>
+
+      <article class="cv-card" data-reveal>
+        <span class="cv-tag" data-i18n="cv.b.tag">Detailed · designed</span>
+        <h3 data-i18n="cv.b.name">Full Story CV</h3>
+        <p data-i18n="cv.b.desc">The designed version — projects, credentials and the academic run, laid out to be read rather than parsed.</p>
+        <div class="cv-actions">
+          <a class="cv-btn solid" href="cv2.html" data-i18n="cv.view">View</a>
+          <a class="cv-btn" href="cv-detailed.pdf" download data-i18n="cv.dl">Download PDF</a>
+          <a class="cv-btn" href="cv2.html#print" target="_blank" data-i18n="cv.print">Print</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="about.kicker">01 — About</div>
+        <h2 class="section-title" data-i18n="about.title">A student who ships.</h2>
+      </div>
+      <p class="section-note" data-i18n="about.note">Science at Dhaka College by day. HTML, CSS and JavaScript the rest of the time.</p>
+    </div>
+
+    <div class="about-grid">
+      <div data-reveal>
+        <p class="about-lead" data-i18n-html="about.lead">I think the web is at its best when it is <em>useful to someone you can actually meet.</em></p>
+        <div class="about-body">
+          <p data-i18n-html="about.p1">I'm <strong>Mahbubur Rahman Musa</strong>, a Science student at Dhaka College (HSC 2027). I taught myself HTML, CSS and JavaScript by rebuilding pages I liked — then started making pages other people needed.</p>
+          <p data-i18n-html="about.p2">Most of my work starts close to home: classmates looking for free notes, hall residents who need one place for updates, my hometown needing a simple directory for doctors and buses. I care about fast pages, readable type, and interfaces that still work on a cheap phone.</p>
+          <p data-i18n-html="about.p3">I have lived in residential halls since Class 4 — four years at Jhalokhati N.S. Kamil Madrasah and now <strong>Room 328, International Hall, Dhaka College</strong>. That life taught me independence, negotiation, and how to get things done without being asked.</p>
+        </div>
+      </div>
+
+      <div data-reveal>
+        <dl class="facts">
+          <div class="fact">
+            <dt data-i18n="facts.1.k">Based in</dt>
+            <dd data-i18n-html="facts.1.v">Dhaka, Bangladesh<small>UTC+6 · Asia/Dhaka</small></dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="facts.2.k">Hometown</dt>
+            <dd data-i18n-html="facts.2.v">Rajapur, Jhalokhati<small>Barishal Division</small></dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="facts.3.k">Currently</dt>
+            <dd data-i18n-html="facts.3.v">HSC 2027 · Science<small>Dhaka College</small></dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="facts.4.k">Last result</dt>
+            <dd data-i18n-html="facts.4.v">Dakhil 2025 · GPA 5.00<small>Madrasah Education Board</small></dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="facts.5.k">Languages</dt>
+            <dd data-i18n-html="facts.5.v">Bangla · English<small>Learning everyday</small></dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="facts.6.k">Learning now</dt>
+            <dd data-i18n-html="facts.6.v">JavaScript · Python<small>AI tooling &amp; automation</small></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== VISION CARD ==================== -->
+<section class="section" style="margin-top: 32px;">
+  <div class="container">
+    <div class="vision-card" data-reveal>
+      <div class="v-txt">
+        <h3 data-i18n="vision.title">My Own Vision</h3>
+        <p data-i18n="vision.sub">HSC 2027 → a scholarship abroad → my own company. In one honest page.</p>
+      </div>
+      <button type="button" data-dialog="visionDialog" data-i18n="vision.cta">Read the vision →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== EDUCATION ==================== -->
+<section class="section" id="education">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="edu.kicker">02 — Education</div>
+        <h2 class="section-title" data-i18n="edu.title">The academic record.</h2>
+      </div>
+      <p class="section-note" data-i18n="edu.note">One exam at a time — with the transcripts, the scholarship and the paper trail to prove it.</p>
+    </div>
+
+    <div class="edu-grid">
+      <article class="edu-card current has-logo" data-reveal>
+        <img class="edu-logo" src="logo-dhakacollege.png" alt="Dhaka College crest" width="62" height="62" loading="lazy" decoding="async">
+        <div class="edu-top"><span class="edu-badge" data-i18n="edu.now">Now</span><span class="edu-year">2025 — 2027</span></div>
+        <h3 data-i18n="edu.hsc.t">HSC · Science</h3>
+        <p class="edu-inst" data-i18n="edu.hsc.i">Dhaka College, Dhaka</p>
+        <p class="edu-desc" data-i18n="edu.hsc.d">Higher Secondary Certificate, 2027 batch. Physics, Chemistry, Biology and Higher Math — plus the clubs and the hall that make up the rest of the education.</p>
+        <div class="edu-meta"><span data-i18n="edu.hsc.m1">Session 2025–26</span><span data-i18n="edu.hsc.m2">International Hall · Room 328</span></div>
+      </article>
+
+      <article class="edu-card has-logo" data-reveal>
+        <img class="edu-logo" src="logo-madrasah.png" alt="Jhalokhati N.S. Kamil Madrasah crest" width="62" height="62" loading="lazy" decoding="async">
+        <div class="edu-top"><span class="edu-badge gold" data-i18n="edu.gold">Golden GPA 5.00</span><span class="edu-year">2025</span></div>
+        <h3 data-i18n="edu.ssc.t">Dakhil (SSC) · Science</h3>
+        <p class="edu-inst" data-i18n="edu.ssc.i">Jhalokhati N.S. Kamil Madrasah</p>
+        <p class="edu-desc" data-i18n="edu.ssc.d">Golden GPA 5.00 under the Bangladesh Madrasah Education Board, plus the Talentpool Scholarship — the result that brought me to Dhaka College.</p>
+        <div class="edu-meta"><span data-i18n="edu.ssc.m1">Madrasah Education Board</span><span data-i18n="edu.ssc.m2">Talentpool Scholarship</span></div>
+        <div class="edu-cardlinks">
+          <a href="certificates.html" data-i18n="edu.viewcert">Certificate ↗</a>
+          <a href="certificates.html" data-i18n="edu.viewres">Result archive ↗</a>
+        </div>
+      </article>
+
+      <article class="edu-card" data-reveal>
+        <div class="edu-top"><span class="edu-badge" data-i18n="edu.jsc.b">JSC</span><span class="edu-year">2019 — 2020</span></div>
+        <h3 data-i18n="edu.jsc.t">Junior School Certificate</h3>
+        <p class="edu-inst" data-i18n="edu.jsc.i">Jhalokhati N.S. Kamil Madrasah</p>
+        <p class="edu-desc" data-i18n="edu.jsc.d">The JSC examination was not held in 2020 — like every student of that batch, I moved to Class 9 on auto-promotion. My last formal board exam before Dakhil was the Ebtedayi Samaponi in 2019.</p>
+        <div class="edu-meta"><span data-i18n="edu.jsc.m1">Exam not held (2020)</span><span data-i18n="edu.jsc.m2">Auto-promoted</span></div>
+      </article>
+
+      <article class="edu-card" data-reveal>
+        <div class="edu-top"><span class="edu-badge" data-i18n="edu.eb.b">Foundation</span><span class="edu-year">2019</span></div>
+        <h3 data-i18n="edu.eb.t">Ebtedayi Samaponi</h3>
+        <p class="edu-inst" data-i18n="edu.eb.i">Bangladesh Madrasah Education Board</p>
+        <p class="edu-desc" data-i18n="edu.eb.d">The first formal certificate in the stack — primary education completed under the Madrasah board.</p>
+        <div class="edu-meta"><span data-i18n="edu.eb.m1">Primary board</span><span data-i18n="edu.eb.m2">2019</span></div>
+      </article>
+    </div>
+
+    <!-- ==================== COMMENDATION ====================
+         The প্রশংসাপত্র from Jhalokhati N.S. Kamil Madrasah.
+         To swap it: drop a new image over commendation.webp.
+         ==================================================== -->
+    <figure class="commend" data-reveal>
+      <button class="cert-thumb commend-thumb" type="button" data-img="commendation.webp" data-title="প্রশংসাপত্র — Jhalokhati N.S. Kamil Madrasah, 2025">
+        <img src="commendation.webp" alt="Commendation certificate from Jhalokhati N.S. Kamil Madrasah" width="360" height="325" loading="lazy" decoding="async">
+        <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+      </button>
+      <figcaption>
+        <span class="commend-kicker" data-i18n="commend.kicker">প্রশংসাপত্র · From the Principal's office, 2025</span>
+        <blockquote data-i18n="commend.quote">“His conduct is cooperative, and he is not involved in any act contrary to law or the State.”</blockquote>
+        <p data-i18n="commend.note">Issued by Jhalokhati N.S. Kamil Madrasah after the Dakhil 2025 result — the same sheet that records the GPA 5.00 and the date it was published.</p>
+        <a class="section-link" href="certificates.html" data-i18n="commend.link">Open it in the archive ↗</a>
+      </figcaption>
+    </figure>
+
+    <a class="archive-cta compact" href="https://thedcarchive.pages.dev/student/1202526010213" target="_blank" rel="noopener" data-reveal>
+      <span class="ac-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/></svg></span>
+      <span class="ac-body">
+        <span class="ac-kicker" data-i18n="edu.cta.k">Verified student record</span>
+        <b data-i18n="edu.l2">Dhaka College live archive</b>
+        <small data-i18n="edu.cta.d">My official student profile and academic dashboard at Dhaka College — updated by the college.</small>
+      </span>
+      <span class="ac-go" data-i18n="edu.cta.go">Open archive &#8599;</span>
+    </a>
+
+    <div class="subhead" data-reveal>
+      <h3 data-i18n="edu.tl.t">The longer story</h3>
+      <p data-i18n="edu.tl.d">Milestones that changed something — not just dates.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl" data-reveal>
+        <div class="tl-year">2019</div>
+        <h3 data-i18n="journey.j1.t">Primary board completed</h3>
+        <p data-i18n="journey.j1.d">Passed the Ebtedayi Samaponi examination under the Bangladesh Madrasah Education Board — the first formal certificate in a long stack.</p>
+        <div class="tags"><span class="tag" data-i18n="journey.j1.tag">Ebtedayi</span><span class="tag">2019</span></div>
+      </div>
+
+      <div class="tl" data-reveal>
+        <div class="tl-year">2025</div>
+        <h3 data-i18n="journey.j2.t">Dakhil — GPA 5.00</h3>
+        <p data-i18n="journey.j2.d">Finished Dakhil in Science with a golden GPA 5.00 from Jhalokhati N.S. Kamil Madrasah. Crests followed from Shikho &amp; Prothom Alo, Chhatrashibir and RETINA.</p>
+        <div class="tags"><span class="tag" data-i18n="journey.j2.tag">GPA 5.00</span><span class="tag" data-i18n="journey.j2.tag2">4 crests</span></div>
+      </div>
+
+      <div class="tl" data-reveal>
+        <div class="tl-year">2025</div>
+        <h3 data-i18n="journey.j3.t">Dhaka College, International Hall</h3>
+        <p data-i18n="journey.j3.d">Moved to Dhaka for HSC 2027 and into Room 328 of International Hall — my study, my workshop and, honestly, my favourite room.</p>
+        <div class="tags"><span class="tag">HSC 2027</span><span class="tag" data-i18n="journey.j3.tag">Room 328</span></div>
+      </div>
+
+      <div class="tl" data-reveal>
+        <div class="tl-year">2026</div>
+        <h3 data-i18n="journey.j4.t">Three products, one habit</h3>
+        <p data-i18n="journey.j4.d">Built and shipped Free Study with Musa, the AI Voice Studio and Rajapur 360°. The habit that stuck: finish the last 10% — the mobile check, the empty state, the broken link.</p>
+        <div class="tags"><span class="tag" data-i18n="journey.j4.tag">Shipped</span><span class="tag" data-i18n="journey.j4.tag2">Community</span></div>
+      </div>
+
+      <div class="tl" data-reveal>
+        <div class="tl-year">2026</div>
+        <h3 data-i18n="journey.j5.t">Campus &amp; national festivals</h3>
+        <p data-i18n="journey.j5.d">Volunteered and co-organized at the 3rd DCCC National Cultural Fiesta, the 3rd DRMC National Cultural Festival and the Youth Summit — plus a human rights workshop with Science Spark and TREK.</p>
+        <div class="tags"><span class="tag" data-i18n="journey.j5.tag">Volunteer</span><span class="tag" data-i18n="journey.j5.tag2">Co-organizer</span></div>
+      </div>
+
+      <div class="tl now" data-reveal>
+        <div class="tl-year" data-i18n="journey.j6.year">NEXT</div>
+        <h3 data-i18n="journey.j6.t">Abroad first, then AI engineering</h3>
+        <p data-i18n="journey.j6.d">Finish HSC strong, earn a fully funded scholarship abroad, and study artificial intelligence or software engineering somewhere that pushes me. Everything on this page is the runway.</p>
+        <div class="tags"><span class="tag" data-i18n="journey.j6.tag">Open to opportunities</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROJECTS ==================== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="work.kicker">03 — Selected work</div>
+        <h2 class="section-title" data-i18n="work.title">Things I shipped.</h2>
+      </div>
+      <p class="section-note" data-i18n="work.note">Three live products, built end to end — from the first sketch to the last mobile check.</p>
+    </div>
+
+    <div class="work-list">
+      <article class="work-item" data-reveal>
+        <span class="work-num">01</span>
+        <div class="work-main">
+          <h3><a class="stretch" href="https://musa965.github.io/my-own-project/voicetyping.html" target="_blank" rel="noopener" data-i18n="work.p1.name">Musa's AI Voice Studio</a> <span class="work-flag" data-i18n="work.p1.flag">Flagship</span></h3>
+          <p class="work-line" data-i18n-html="work.p1.desc"><b>Problem</b> — a quick voice note should not need an app install. <b>Build</b> — a browser studio with a live spectrum, playback and speech-to-text. <b>Result</b> — works offline and is used by classmates for notes and speaking practice.</p>
+          <p class="work-role" data-i18n-html="work.p1.role"><b>Role</b> design, front-end, audio pipeline <span class="sep">/</span> <b>Stack</b> Web Audio API, Canvas, Speech API</p>
+          <div class="work-links">
+            <a href="https://musa965.github.io/my-own-project/voicetyping.html" target="_blank" rel="noopener" data-i18n="work.liveSite">Live site &#8599;</a>
+            <a href="https://github.com/musa965/my-own-project" target="_blank" rel="noopener" data-i18n="work.source">Source &#8599;</a>
+          </div>
+        </div>
+        <div class="work-side"><span class="work-year">2026</span><span class="work-live" data-i18n="work.live">Live</span></div>
+      </article>
+
+      <article class="work-item" data-reveal>
+        <span class="work-num">02</span>
+        <div class="work-main">
+          <h3><a class="stretch" href="https://musa965.github.io/free-study/" target="_blank" rel="noopener" data-i18n="work.p2.name">Free Study with Musa</a></h3>
+          <p class="work-line" data-i18n-html="work.p2.desc"><b>Problem</b> — good free study material is scattered across chats and drives. <b>Build</b> — 27 curated collections and 110+ links with search, filters and subject-level access. <b>Result</b> — one link students can share instead of ten.</p>
+          <p class="work-role" data-i18n-html="work.p2.role"><b>Role</b> curation, design, build <span class="sep">/</span> <b>Stack</b> HTML, CSS, JavaScript, GitHub Pages</p>
+          <div class="work-links">
+            <a href="https://musa965.github.io/free-study/" target="_blank" rel="noopener" data-i18n="work.liveSite">Live site &#8599;</a>
+            <a href="https://github.com/musa965/free-study" target="_blank" rel="noopener" data-i18n="work.source">Source &#8599;</a>
+          </div>
+        </div>
+        <div class="work-side"><span class="work-year">2026</span><span class="work-live" data-i18n="work.live">Live</span></div>
+      </article>
+
+      <article class="work-item" data-reveal>
+        <span class="work-num">03</span>
+        <div class="work-main">
+          <h3><a class="stretch" href="https://musa965.github.io/my-own-project/rajapur.html" target="_blank" rel="noopener" data-i18n="work.p4.name">Rajapur 360° Digital Hub</a></h3>
+          <p class="work-line" data-i18n-html="work.p4.desc"><b>Problem</b> — doctor schedules and bus timings lived in word of mouth. <b>Build</b> — a lightweight directory with specialist doctors, hospital details and intercity bus timings. <b>Result</b> — one link answers what people used to ask in group chats.</p>
+          <p class="work-role" data-i18n-html="work.p4.role"><b>Role</b> research, design, build <span class="sep">/</span> <b>Stack</b> HTML, CSS, JavaScript</p>
+          <div class="work-links">
+            <a href="https://musa965.github.io/my-own-project/rajapur.html" target="_blank" rel="noopener" data-i18n="work.liveSite">Live site &#8599;</a>
+            <a href="https://github.com/musa965/my-own-project" target="_blank" rel="noopener" data-i18n="work.source">Source &#8599;</a>
+          </div>
+        </div>
+        <div class="work-side"><span class="work-year">2026</span><span class="work-live" data-i18n="work.live">Live</span></div>
+      </article>
+    </div>
+
+    <div class="prog-block" data-reveal>
+      <div class="prog-head"><span class="prog-dot" aria-hidden="true"></span><b data-i18n="work.prog.head">In progress — on the bench right now</b></div>
+      <div class="prog-list">
+        <article class="prog-item">
+          <span class="prog-state" data-i18n="work.prog.s1">Building</span>
+          <div class="prog-main">
+            <h4 data-i18n="work.prog.p1.name">Moments archive 2026</h4>
+            <p data-i18n="work.prog.p1.desc">A visual archive for campus, summits and the people around them — one link, filterable, built and still collecting frames.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          </div>
+        </article>
+        <article class="prog-item">
+          <span class="prog-state" data-i18n="work.prog.s2">Polishing</span>
+          <div class="prog-main">
+            <h4 data-i18n="work.prog.p2.name">Portfolio 2026 rebuild</h4>
+            <p data-i18n="work.prog.p2.desc">This page in its current form — bilingual, two CVs, a credential archive and a photo archive behind it. The last 10% is always the longest.</p>
+            <div class="tags"><span class="tag">EN / বাংলা</span><span class="tag">Performance</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="meta-project" data-reveal>
+      <p data-i18n-html="work.meta"><b>This page is a project too.</b> Hand-written HTML, CSS and JavaScript. No framework, no build step, no tracking pixels.</p>
+      <span data-i18n="work.meta2">You are here</span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SKILLS ==================== -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="skills.kicker">04 — Capabilities</div>
+        <h2 class="section-title" data-i18n="skills.title">What I work with.</h2>
+      </div>
+      <p class="section-note" data-i18n="skills.note">Honest levels, not buzzwords. Everything below is something I have actually used to ship.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <h3><span class="idx">01</span> <span data-i18n="skills.c1">Programming</span></h3>
+        <p data-i18n="skills.c1s">The languages behind every project.</p>
+        <div class="skill-row"><span class="skill-name">HTML5 &amp; semantics</span><span class="skill-pct">92%</span><div class="skill-bar"><i data-w="92"></i></div></div>
+        <div class="skill-row"><span class="skill-name">CSS3 &amp; responsive layout</span><span class="skill-pct">88%</span><div class="skill-bar"><i data-w="88"></i></div></div>
+        <div class="skill-row"><span class="skill-name">JavaScript</span><span class="skill-pct">72%</span><div class="skill-bar"><i data-w="72"></i></div></div>
+        <div class="skill-row"><span class="skill-name">Python</span><span class="skill-pct">68%</span><div class="skill-bar"><i data-w="68"></i></div></div>
+        <div class="skill-row"><span class="skill-name">C</span><span class="skill-pct">55%</span><div class="skill-bar"><i data-w="55"></i></div></div>
+      </div>
+
+      <div class="skill-card" data-reveal>
+        <h3><span class="idx">02</span> <span data-i18n="skills.c2">Web &amp; interface</span></h3>
+        <p data-i18n="skills.c2s">How it feels when the work is finished.</p>
+        <div class="skill-row"><span class="skill-name">Tailwind CSS</span><span class="skill-pct">70%</span><div class="skill-bar"><i data-w="70"></i></div></div>
+        <div class="skill-row"><span class="skill-name">Bootstrap</span><span class="skill-pct">65%</span><div class="skill-bar"><i data-w="65"></i></div></div>
+        <div class="skill-row"><span class="skill-name">React</span><span class="skill-pct">40%</span><div class="skill-bar"><i data-w="40"></i></div></div>
+        <div class="skill-row"><span class="skill-name">Responsive &amp; accessibility</span><span class="skill-pct">85%</span><div class="skill-bar"><i data-w="85"></i></div></div>
+      </div>
+
+      <div class="skill-card" data-reveal>
+        <h3><span class="idx">03</span> <span data-i18n="skills.c3">AI &amp; tools</span></h3>
+        <p data-i18n="skills.c3s">The tools I reach for while building.</p>
+        <div class="tags">
+          <span class="tag-lg" data-i18n="skills.t14">AI prompting</span>
+          <span class="tag-lg" data-i18n="skills.t15">Prompt workflows</span>
+          <span class="tag-lg" data-i18n="skills.t16">Content generation</span>
+          <span class="tag-lg" data-i18n="skills.t17">Canva</span>
+          <span class="tag-lg" data-i18n="skills.t18">Figma basics</span>
+          <span class="tag-lg" data-i18n="skills.t19">VS Code</span>
+          <span class="tag-lg" data-i18n="skills.t20">Google Workspace</span>
+          <span class="tag-lg" data-i18n="skills.t21">Digital marketing</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-reveal>
+        <h3><span class="idx">04</span> <span data-i18n="skills.c4">Leadership &amp; people</span></h3>
+        <p data-i18n="skills.c4s">Learned in halls, clubs and festival floors.</p>
+        <div class="tags">
+          <span class="tag-lg" data-i18n="skills.t1">Public speaking</span>
+          <span class="tag-lg" data-i18n="skills.t2">Leadership</span>
+          <span class="tag-lg" data-i18n="skills.t3">Event operations</span>
+          <span class="tag-lg" data-i18n="skills.t4">Negotiation</span>
+          <span class="tag-lg" data-i18n="skills.t5">Teamwork</span>
+          <span class="tag-lg" data-i18n="skills.t6">Peer mentoring</span>
+          <span class="tag-lg" data-i18n="skills.t7">Volunteering</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-foot" data-reveal>
+      <p><b data-i18n="skills.footT">Science, still.</b> <span data-i18n="skills.footD">Physics, maths, aerospace concepts, propulsion systems, scientific writing and data analysis — the things that keep me curious.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== AWARDS ==================== -->
+<section class="section" id="awards">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="awards.kicker">05 — Achievements &amp; credentials</div>
+        <h2 class="section-title" data-i18n="awards.title">A paper trail of effort.</h2>
+      </div>
+      <p class="section-note" data-i18n="awards.note">Transcripts, crests, olympiads and volunteer awards — every one of them earned between 2019 and 2026.</p>
+    </div>
+
+    <div class="awards-top">
+      <div data-reveal>
+        <div class="award-count">28</div>
+        <p data-i18n="awards.countnote">Certificates, crests and recognitions collected so far — with the full, verified archive kept on its own page.</p>
+      </div>
+      <div data-reveal>
+        <p data-i18n="awards.note2">Six of the ones that mattered most, shown here. The complete set — documents, crests and HD scans — lives in the certificate archive.</p>
+        <p class="cert-hint" data-i18n="awards.hint">Tap any card to preview the scan, or open the archive to filter all 28 by category.</p>
+      </div>
+    </div>
+
+
+    <!-- Each card: a real scan thumbnail (click opens the lightbox) + a link to the full archive.
+         To add one, copy an <article>, set data-cat, then set the thumbnail data-img and data-title. -->
+    <div class="cert-grid" id="certGrid">
+      <article class="cert" data-cat="academic" data-reveal>
+        <button class="cert-thumb" type="button" data-img="certs/dakhil-2025.webp" data-fallback="https://i.ibb.co.com/YzjD4dG/Screenshot-2026-10-18-013720.png" data-title="Dakhil Examination — GPA 5.00" aria-label="Preview Dakhil Examination transcript 2025">
+          <img src="certs/dakhil-2025.webp" data-fallback="https://i.ibb.co.com/YzjD4dG/Screenshot-2026-10-18-013720.png" alt="Dakhil Examination transcript 2025" width="640" height="400" loading="lazy" decoding="async">
+          <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-type" data-i18n="awards.c1.type">Academic</span>
+          <h4 data-i18n="awards.c1.name">Dakhil Examination — GPA 5.00</h4>
+          <p data-i18n="awards.c1.desc">Official transcript, Science group, Madrasah Education Board Dhaka.</p>
+          <span class="verify"><span>2025</span><a href="certificates.html" data-i18n="awards.archive">Archive &#8599;</a></span>
+        </div>
+      </article>
+
+      <article class="cert" data-cat="merit" data-reveal>
+        <button class="cert-thumb" type="button" data-img="certs/iyiis-treasure-2026.webp" data-fallback="https://i.ibb.co.com/TBDqrpxZ/Gemini-Generated-Image-qsca0hqsca0hqsca.jpg" data-title="1st Place — IYIIS Treasure Hunt" aria-label="Preview IYIIS Treasure Hunt first-place certificate">
+          <img src="certs/iyiis-treasure-2026.webp" data-fallback="https://i.ibb.co.com/TBDqrpxZ/Gemini-Generated-Image-qsca0hqsca0hqsca.jpg" alt="IYIIS Treasure Hunt first-place certificate" width="640" height="400" loading="lazy" decoding="async">
+          <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-type" data-i18n="awards.c15.type">Award</span>
+          <h4 data-i18n="awards.c15.name">1st Place — IYIIS Treasure Hunt</h4>
+          <p data-i18n="awards.c15.desc">First place with Team Treasure Friend at the International Youth Impact &amp; Innovation Summit 2026.</p>
+          <span class="verify"><span>2026</span><a href="certificates.html#iyiis-treasure-2026" data-i18n="awards.archive">Archive &#8599;</a></span>
+        </div>
+      </article>
+
+      <article class="cert" data-cat="merit" data-reveal>
+        <button class="cert-thumb fit-contain" type="button" data-img="certs/iyiis-crest-2026.webp" data-title="Honourable Gift — IYIIS Winner's Crest" aria-label="Preview the IYIIS winner's crest">
+          <img src="certs/iyiis-crest-2026.webp" alt="IYIIS 2026 winner's crest" width="640" height="400" loading="lazy" decoding="async">
+          <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-type" data-i18n="awards.c19.type">Crest</span>
+          <h4 data-i18n="awards.c19.name">Honourable Gift — Winner's Crest</h4>
+          <p data-i18n="awards.c19.desc">The winner's shield for 1st place in the Treasure Hunt Challenge, IYIIS 2026.</p>
+          <span class="verify"><span>2026</span><a href="certificates.html#iyiis-crest-2026" data-i18n="awards.archive">Archive &#8599;</a></span>
+        </div>
+      </article>
+
+      <article class="cert" data-cat="leadership" data-reveal>
+        <button class="cert-thumb fit-contain" type="button" data-img="certs/dccf-2026.webp" data-fallback="https://i.ibb.co.com/zVPK1RQM/Gemini-Generated-Image-qsca0hqsca0hqsca-2.jpg" data-title="Co-Organizer — DCCC National Cultural Fiesta 2026" aria-label="Preview DCCC National Cultural Fiesta co-organizer certificate">
+          <img src="certs/dccf-2026.webp" data-fallback="https://i.ibb.co.com/zVPK1RQM/Gemini-Generated-Image-qsca0hqsca0hqsca-2.jpg" alt="DCCC National Cultural Fiesta 2026 co-organizer certificate" width="640" height="400" loading="lazy" decoding="async">
+          <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-type" data-i18n="awards.c16.type">Leadership</span>
+          <h4 data-i18n="awards.c16.name">Co-Organizer — Event Segment</h4>
+          <p data-i18n="awards.c16.desc">Co-organizer of the Event Segment at the 4th DCCC National Cultural Fiesta 2026, Dhaka College Cultural Club.</p>
+          <span class="verify"><span>2026</span><a href="certificates.html#dccf-2026" data-i18n="awards.archive">Archive &#8599;</a></span>
+        </div>
+      </article>
+
+      <article class="cert" data-cat="academic" data-reveal>
+        <button class="cert-thumb" type="button" data-img="certs/bsrs-2026.webp" data-fallback="https://i.ibb.co.com/vCWPm5rV/Gemini-Generated-Image-wz0dy3wz0dy3wz0d.jpg" data-title="Research Fundamentals — BSRS Webinar" aria-label="Preview Bangladesh Space Research Society webinar certificate">
+          <img src="certs/bsrs-2026.webp" data-fallback="https://i.ibb.co.com/vCWPm5rV/Gemini-Generated-Image-wz0dy3wz0dy3wz0d.jpg" alt="Bangladesh Space Research Society research webinar certificate" width="640" height="400" loading="lazy" decoding="async">
+          <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-type" data-i18n="awards.c17.type">Research</span>
+          <h4 data-i18n="awards.c17.name">Research Fundamentals — BSRS</h4>
+          <p data-i18n="awards.c17.desc">Research methods, scientific tools and discovery with the Bangladesh Space Research Society, 13 November 2026.</p>
+          <span class="verify"><span>2026</span><a href="certificates.html#bsrs-2026" data-i18n="awards.archive">Archive &#8599;</a></span>
+        </div>
+      </article>
+
+      <article class="cert" data-cat="technical" data-reveal>
+        <button class="cert-thumb fit-contain" type="button" data-img="certs/claude-code.webp" data-fallback="https://i.ibb.co.com/zqCbp94/claude-academy-badge-claude-code-in-action.png" data-title="Claude Code in Action — verification badge" aria-label="Preview the Claude Code in Action completion badge">
+          <img src="certs/claude-code.webp" data-fallback="https://i.ibb.co.com/zqCbp94/claude-academy-badge-claude-code-in-action.png" alt="Claude Code in Action completion badge" width="640" height="400" loading="lazy" decoding="async">
+          <span class="cert-zoom" data-i18n="awards.preview">Preview</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-type" data-i18n="awards.c13.type">Course</span>
+          <h4 data-i18n="awards.c13.name">Claude Code in Action</h4>
+          <p data-i18n="awards.c13.desc">Claude Academy course on agentic coding workflows, project context and shipping with AI assistance.</p>
+          <span class="verify"><span>2026</span><a class="verify-cta" href="https://academy.claude.com/verify/2703a540fc4f504a7f5485643dff402e" target="_blank" rel="noopener" data-i18n="awards.verify">Verify &#8599;</a></span>
+        </div>
+      </article>
+
+      
+    </div>
+
+    <a class="archive-cta" href="certificates.html" data-reveal>
+      <span class="ac-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></svg></span>
+      <span class="ac-body">
+        <span class="ac-kicker" data-i18n="awards.cta.k">Full archive · 28 documents · 7 crests</span>
+        <b data-i18n="awards.cta.t">Open the full certificate archive</b>
+        <small data-i18n="awards.cta.d">All 28 documents — transcripts, crests, olympiads and course badges, with HD scans and live verification in one shareable link.</small>
+      </span>
+      <span class="ac-go" data-i18n="awards.cta.go">Browse archive &#8599;</span>
+    </a>
+  </div>
+</section>
+
+<!-- ==================== LEADERSHIP ==================== -->
+<section class="section" id="leadership">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="lead.kicker">06 — Experience &amp; leadership</div>
+        <h2 class="section-title" data-i18n="lead.title">Where I show up.</h2>
+      </div>
+      <p class="section-note" data-i18n="lead.note">Ten organizations, national festivals, summits and olympiads — one rule: if I join, I actually work.</p>
+    </div>
+
+    <div class="org-grid">
+      <div class="org" data-reveal><span class="org-mark">SC</span><span><b data-i18n="lead.o1">Dhaka College Science Club</b><small data-i18n="lead.member">Member</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">CC</span><span><b data-i18n="lead.o2">Dhaka College Cultural Club</b><small data-i18n="lead.volunteer">Member · Volunteer</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">IT</span><span><b data-i18n="lead.o3">Dhaka College IT Club</b><small data-i18n="lead.member">Member</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">MC</span><span><b data-i18n="lead.o4">Dhaka College Math Club</b><small data-i18n="lead.director">Director of Research &amp; Communication</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">EW</span><span><b data-i18n="lead.o5">Eco Warriors</b><small data-i18n="lead.member">Member</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">DW</span><span><b data-i18n="lead.o6">Dream On The Way</b><small data-i18n="lead.member">Member</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">AN</span><span><b data-i18n="lead.o7">An-Nasru Social Foundation</b><small data-i18n="lead.member">Member</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">✦</span><span><b data-i18n="lead.o8">National festivals</b><small data-i18n="lead.o8s">Volunteer &amp; co-organizer</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">◎</span><span><b data-i18n="lead.o9">Youth Summit &amp; workshops</b><small data-i18n="lead.o9s">Participant · Volunteer</small></span></div>
+      <div class="org" data-reveal><span class="org-mark">SD</span><span><b data-i18n="lead.o10">Student Developer</b><small data-i18n="lead.o10s">Self-initiated · 2025–present</small></span></div>
+    </div>
+
+    <div class="events">
+      <div class="event" data-reveal>
+        <b data-i18n="lead.e1.t">3rd DCCC National Cultural Fiesta 2025</b>
+        <p data-i18n="lead.e1.d">Volunteer award for outstanding commitment and enthusiastic service — Dhaka College Cultural Club.</p>
+      </div>
+      <div class="event" data-reveal>
+        <b data-i18n="lead.e2.t">3rd DRMC National Cultural Festival 2026</b>
+        <p data-i18n="lead.e2.d">Participation and event-floor support at Dhaka Residential Model College.</p>
+      </div>
+      <div class="event" data-reveal>
+        <b data-i18n="lead.e3.t">International Youth Summit 2026</b>
+        <p data-i18n="lead.e3.d">Served as In-Charge, coordinating outreach, participant support and event-floor teamwork.</p>
+      </div>
+      <div class="event" data-reveal>
+        <b data-i18n="lead.e4.t">BAF Shaheen Quiz Olympiad</b>
+        <p data-i18n="lead.e4.d">Represented the college as an olympiad participant, testing quick thinking and subject knowledge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WRITINGS / NOTES ==================== -->
+<section class="section" id="notes">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="notes.kicker">07 — Writings</div>
+        <h2 class="section-title" data-i18n="notes.title">Thinking out loud.</h2>
+      </div>
+      <p class="section-note" data-i18n="notes.note">Short essays about building, learning and living in a hall. Written by me, not generated.</p>
+    </div>
+
+    <div class="notes-grid">
+      <button class="note" type="button" data-dialog="note1Dialog" data-reveal>
+        <span class="n-meta"><span data-i18n="notes.n1.tag">Education</span><span>4 min</span></span>
+        <h3 data-i18n="notes.n1.title">Why I built a study hub instead of a notes app</h3>
+        <p data-i18n="notes.n1.exc">The problem was never a lack of PDFs. It was that nobody could find the right one at 11pm before a test.</p>
+        <span data-i18n="notes.read">Read the note &#8594;</span>
+      </button>
+
+      <button class="note" type="button" data-dialog="note2Dialog" data-reveal>
+        <span class="n-meta"><span data-i18n="notes.n2.tag">Craft</span><span>3 min</span></span>
+        <h3 data-i18n="notes.n2.title">Designing for a 3G connection</h3>
+        <p data-i18n="notes.n2.exc">Most of my readers are on a cheap phone with one bar of signal. That changes every design decision.</p>
+        <span data-i18n="notes.read">Read the note &#8594;</span>
+      </button>
+
+      <button class="note" type="button" data-dialog="note3Dialog" data-reveal>
+        <span class="n-meta"><span data-i18n="notes.n3.tag">Life</span><span>4 min</span></span>
+        <h3 data-i18n="notes.n3.title">What hall life taught me about shipping</h3>
+        <p data-i18n="notes.n3.exc">I have lived in residential halls since Class 4 — Barishal, then four years at N.S. Kamil, now Room 328 at International Hall. People sometimes say that growing up away from home takes something from a student. For me it added things I could not have learned in a comfortable room.</p>
+        <span data-i18n="notes.read">Read the note &#8594;</span>
+      </button>
+    </div>
+
+    <p class="writings-foot" data-reveal>
+      <span data-i18n="notes.foot">Longer pieces — on AI, education and the web in Bangladesh — are in the draft folder.</span>
+      <a class="section-link" href="mailto:mahbuburrahmanmusa99@gmail.com?subject=Writing%20idea" data-i18n="notes.suggest">Suggest a topic &#8594;</a>
+    </p>
+  </div>
+</section>
+
+<!-- ==================== MOMENTS ==================== -->
+<section class="section" id="moments">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="mom.kicker">08 — Visuals &amp; memories</div>
+        <h2 class="section-title" data-i18n="mom.title">Captured, not staged.</h2>
+      </div>
+      <p class="section-note" data-i18n="mom.note">Five frames from the ambassador year — campus ambassadors and the top moments, nothing repeated. The other 42 frames live in the full archive, one click below.</p>
+    </div>
+
+    <div class="gallery gallery-hero" id="gallery">
+      <figure class="shot big" data-cat="campus" data-reveal>
+        <img src="moments/01-mccsc-ambassador-2026.webp" alt="MCCSC Mind Park — campus ambassador" width="1131" height="1391" loading="lazy" decoding="async">
+        <figcaption data-i18n="mom.g1">MCCSC Mind Park — campus ambassador</figcaption>
+      </figure>
+      <figure class="shot" data-cat="campus" data-reveal>
+        <img src="moments/02-bso-campus-lead.webp" alt="BSO Season-4 campus lead" width="993" height="1400" loading="lazy" decoding="async">
+        <figcaption data-i18n="mom.g2">BSO Season-4 campus lead</figcaption>
+      </figure>
+      <figure class="shot" data-cat="campus" data-reveal>
+        <img src="moments/03-brain-battle-ambassador.webp" alt="National Brain Battle ambassador" width="424" height="432" loading="lazy" decoding="async">
+        <figcaption data-i18n="mom.g3">National Brain Battle ambassador</figcaption>
+      </figure>
+      <figure class="shot" data-cat="campus" data-reveal>
+        <img src="moments/04-amaze-chess-ambassador.webp" alt="Amaze Youth Chess ambassador" width="640" height="646" loading="lazy" decoding="async">
+        <figcaption data-i18n="mom.g4">Amaze Youth Chess ambassador</figcaption>
+      </figure>
+      <figure class="shot" data-cat="campus" data-reveal>
+        <img src="moments/05-fiesta-stage-group-2026.webp" alt="4th DCCC National Cultural Fiesta" width="1454" height="1082" loading="lazy" decoding="async">
+        <figcaption data-i18n="mom.g5">4th DCCC National Cultural Fiesta</figcaption>
+      </figure>
+    </div>
+
+    <p class="gallery-count" data-reveal data-i18n="mom.count">5 frames on this page · 47 in the archive — no photo is repeated between sections.</p>
+
+    <a class="archive-cta" href="moments.html" data-reveal>
+      <span class="ac-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></span>
+      <span class="ac-body">
+        <span class="ac-kicker" data-i18n="mom.cta.k">Full archive · all 47 frames · nothing missing</span>
+        <b data-i18n="mom.cta.t">Open the full moments archive</b>
+        <small data-i18n="mom.cta.d">Every frame that is not on this page — ambassadorships, summits, campus life, hall and the people around them. Filterable, full-size, with a back arrow to this portfolio.</small>
+      </span>
+      <span class="ac-go" data-i18n="mom.cta.go">Browse photos &#8599;</span>
+    </a>
+
+    <div class="archive-sub" data-reveal>
+      <a class="section-link" href="https://thedcarchive.pages.dev/student/1202526010213" target="_blank" rel="noopener" data-i18n="mom.academic">Academic moments at Dhaka College →</a>
+      <a class="section-link" href="https://dchall.pro.bd/" target="_blank" rel="noopener" data-i18n="mom.hallcta">Visit dchall.pro.bd ↗</a>
+      <a class="section-link" href="https://www.dhakacollege.edu.bd/" target="_blank" rel="noopener" data-i18n="mom.dcofficial">Dhaka College — official site ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HALL ==================== -->
+<section class="section hall-section" id="hall">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="hall.kicker">09 — Room 328</div>
+        <h2 class="section-title" data-i18n="hall.title">The hall that raised me.</h2>
+      </div>
+      <p class="section-note" data-i18n="hall.note">Room 328, International Hall, Dhaka College — the desk, the corridor and the neighbours who read every draft.</p>
+    </div>
+
+    <div class="hall-badges" data-reveal>
+      <span data-i18n="hall.badge1">Residential since Class 4</span>
+      <span data-i18n="hall.badge2">Room 328 · International Hall</span>
+      <span data-i18n="hall.badge3">4 years · N.S. Kamil Madrasah</span>
+      <span data-i18n="hall.badge4">Dhaka College · since 2025</span>
+    </div>
+
+    <div class="hall-grid" data-reveal>
+      <figure class="hall-shot hall-wide">
+        <img src="moments/extra-01-golden-era-hall.webp" alt="International Hall entrance and friends at Dhaka College" width="640" height="640" loading="lazy" decoding="async">
+        <figcaption data-i18n="hall.cap1">Hall days — the brick arch, the field and a trip to Mawa</figcaption>
+      </figure>
+      <figure class="hall-shot">
+        <img src="moments/extra-02-room-328.webp" alt="Inside Room 328 at International Hall" width="640" height="640" loading="lazy" decoding="async">
+        <figcaption data-i18n="hall.cap2">Room 328 — desk, shelf, kettle, everything</figcaption>
+      </figure>
+      <figure class="hall-shot">
+        <img src="moments/extra-07-go-to-team.webp" alt="Hall friends outside the building" width="640" height="640" loading="lazy" decoding="async">
+        <figcaption data-i18n="hall.cap3">The go-to team, outside the block</figcaption>
+      </figure>
+    </div>
+
+    <blockquote class="hall-quote" data-reveal>
+      <span data-i18n="hall.quote">“A shared room teaches you things a classroom cannot — how to work while six people talk, and how to keep a project alive on a bad night.”</span>
+      <cite data-i18n="hall.cite">Room 328 · International Hall · Dhaka College</cite>
+    </blockquote>
+
+    <div class="hall-text" data-reveal>
+      <p data-i18n-html="hall.p1">I have lived in residential halls since Class 4 — four years at <b>Jhalakathi N.S. Kamil Madrasah</b>, and now <b>Room 328 of International Hall</b> at Dhaka College. A shared room teaches you things a classroom cannot: how to work while six people talk, how to keep a project alive on a bad night, and how to ask for help without wasting anyone's time.</p>
+      <p data-i18n-html="hall.p2">Almost everything on this page was built here. <b>Free Study</b> started as notes on my bed; <b>Rajapur 360°</b> was researched between classes; the hall site was built with my neighbours because the paper notice board was never on time. The hall is not the place I stay — it is the place that made the work possible.</p>
+    </div>
+
+    <a class="hall-card" href="https://dchall.pro.bd/" target="_blank" rel="noopener" data-reveal>
+      <span class="hc-body">
+        <b data-i18n="hall.link.t">International Hall, Dhaka College — official site</b>
+        <span class="hc-sub" data-i18n="hall.link.d">Notices, results, gallery and hall information, maintained with the residents.</span>
+      </span>
+      <span class="hc-go" data-i18n="hall.link.go">dchall.pro.bd ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- ==================== CONTACT ==================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <div class="kicker" data-i18n="contact.kicker">10 — Contact</div>
+        <h2 class="section-title" data-i18n-html="contact.title">Have a problem worth <em>solving?</em></h2>
+      </div>
+      <p class="section-note" data-i18n="contact.note">A project idea, a question, or just a hello — WhatsApp and email reach me fastest.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div data-reveal>
+        <p class="contact-sub" data-i18n="contact.sub">I'm open to internships, collaborations, campus projects and any conversation about the web, science or studying abroad.</p>
+
+        <div class="tags">
+          <span class="tag-lg" data-i18n="contact.tag1">Internships</span>
+          <span class="tag-lg" data-i18n="contact.tag2">Collaborations</span>
+          <span class="tag-lg" data-i18n="contact.tag3">Campus projects</span>
+          <span class="tag-lg" data-i18n="contact.tag4">Study abroad · 2027</span>
+        </div>
+
+        <p class="contact-meta">Dhaka, Bangladesh · UTC+6 · usually replies within a day</p>
+
+        <p class="contact-meta">
+          <a href="https://t.me/+8801892737488" target="_blank" rel="noopener">Telegram</a> ·
+          <a href="https://wa.me/8801737844314" target="_blank" rel="noopener" aria-label="Message on WhatsApp">WhatsApp</a> ·
+          <a href="mailto:mahbuburrahmanmusa99@gmail.com">Email</a>
+        </p>
+      </div>
+
+      <div class="form-card" data-reveal>
+        <h3 data-i18n="form.title">Send a message</h3>
+        <p data-i18n="form.sub">Goes straight to my inbox. No account, no spam.</p>
+        <form id="contactForm" action="https://formsubmit.co/ajax/mahbuburrahmanmusa99@gmail.com" data-native-action="https://formsubmit.co/mahbuburrahmanmusa99@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New message from your portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_autoresponse" value="Thank you for your opinion — your message has reached Mahbubur Rahman Musa. I will read it and reply as soon as I can.">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field">
+            <label for="cfName" data-i18n="form.name">Your name</label>
+            <input id="cfName" name="name" type="text" required autocomplete="name" placeholder="Rahim Ahmed" data-en-ph="Rahim Ahmed">
+          </div>
+          <div class="field">
+            <label for="cfEmail" data-i18n="form.email">Your email</label>
+            <input id="cfEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="cfMsg" data-i18n="form.msg">Message</label>
+            <textarea id="cfMsg" name="message" required placeholder="Tell me what you're working on…" data-en-ph="Tell me what you're working on…"></textarea>
+          </div>
+          <button type="submit" data-i18n="form.send">Send message</button>
+          <p class="form-note" data-i18n="form.note">Prefer email? Write to mahbuburrahmanmusa99@gmail.com — I read everything.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" aria-label="Musa — back to top">
+          <img class="brand-avatar" src="avatar.webp" alt="Mahbubur Rahman Musa" width="34" height="34" loading="lazy" decoding="async">
+          <span class="brand-text">musa<span class="accent">.</span><small>PORTFOLIO — 2026</small></span>
+        </a>
+        <p data-i18n="foot.about">Student developer from Dhaka College. I build fast, useful websites for students, halls and my hometown — and I keep them online for free.</p>
+        <p class="foot-stack">Vanilla HTML, CSS &amp; JavaScript — no framework, no trackers, hosted on GitHub Pages.</p>
+      </div>
+      <div class="foot-col">
+        <h5 data-i18n="foot.explore">Explore</h5>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#notes" data-i18n="nav.writings">Writings</a>
+      </div>
+      <div class="foot-col">
+        <h5 data-i18n="foot.academic">Academic</h5>
+        <a href="certificates.html" data-i18n="foot.certs">Certificates &amp; crests</a>
+        <a href="moments.html" data-i18n="foot.moments">Moments</a>
+        <a href="#cv" data-i18n="foot.cv">Two CVs</a>
+        <a href="https://thedcarchive.pages.dev/student/1202526010213" target="_blank" rel="noopener" data-i18n="foot.results">Results</a>
+      </div>
+      <div class="foot-col">
+        <h5 data-i18n="foot.connect">Connect</h5>
+        <a href="mailto:mahbuburrahmanmusa99@gmail.com">Email</a>
+        <a href="https://github.com/musa965" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/musamahbubur99" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/share/1Hy5Lds5ZX/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.linkedin.com/in/mahbubur-rahman-musa-40084344b" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://t.me/+8801892737488" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+
+    <div class="foot-word" aria-hidden="true">MUSA</div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Mahbubur Rahman Musa <span class="dot">·</span> <span data-i18n="foot.built">Hand-built in Dhaka</span></span>
+      <span><span data-i18n="foot.visits">Visits</span> <span id="visits">—</span> <span class="dot">·</span> <span data-i18n="foot.updated">Updated Dec 2026</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== DIALOGS ==================== -->
+<dialog id="visionDialog" aria-labelledby="visionTitle">
+  <div class="dlg-head">
+    <span class="kicker" data-i18n="vision.kicker">My Own Vision</span>
+    <button class="dlg-close" type="button" data-close aria-label="Close">✕</button>
+  </div>
+  <div class="dlg-body">
+    <h2 id="visionTitle" data-i18n="vision.d.title">The version of me I'm building toward.</h2>
+    <p data-i18n="vision.d.p1">Right now the whole plan runs through one number: my HSC result. I'm in my <strong>second year of Science at Dhaka College</strong>, and the next twelve months are about turning that into a result strong enough to take me abroad — <strong>Germany, the USA or China</strong> — on a full scholarship.</p>
+    <p data-i18n="vision.d.p2">The field I want is the one rewriting everything else: <strong>artificial intelligence, automation and prompt engineering</strong>, with real software engineering underneath it. Not calling an API and hoping — understanding the systems well enough to build with them, and to keep building when the tools change every six months.</p>
+    <p data-i18n="vision.d.p3">The end of that road isn't a job title. It's <strong>my own company</strong>: a small team shipping software and AI tools that fix problems I can actually see, the way I already build for my hall, my college and my hometown. Working for someone else first is fine — it's just not the destination.</p>
+    <blockquote data-i18n="vision.d.q">“Build small. Ship it. Then make it better for the person who actually uses it.”</blockquote>
+    <p data-i18n="vision.d.p4b">And I want to keep the parts that aren't code: reading about aerospace, travelling when I can, and being the friend who shows up when the hall needs a hand.</p>
+    <p style="color:var(--dim);font-size:12px" data-i18n="vision.d.p4">Last updated: December 2026. This page will change as I do.</p>
+  </div>
+</dialog>
+
+<dialog id="note1Dialog" aria-labelledby="note1Title">
+  <div class="dlg-head">
+    <span class="kicker" data-i18n="notes.n1.tag">Education</span>
+    <button class="dlg-close" type="button" data-close aria-label="Close">✕</button>
+  </div>
+  <div class="dlg-body">
+    <h2 id="note1Title" data-i18n="notes.n1.title">Why I built a study hub instead of a notes app</h2>
+    <p data-i18n="notes.n1.p1">Every few months someone in a group chat asks for “the Physics 2nd paper book” and gets eleven replies, four of them dead links. The problem was never a shortage of PDFs. It was that nobody could find the right one at 11pm before a test.</p>
+    <p data-i18n="notes.n1.p2">A notes app would have asked students to create an account, upload their own files and maintain a second library. A study hub does the opposite: one page, one search box, everything already collected. No login, no upload, no app install.</p>
+    <p data-i18n="notes.n1.p3">The lesson stuck with me: before writing code, find out what people are already doing. They were already sharing links. I just made the sharing place better.</p>
+  </div>
+</dialog>
+
+<dialog id="note2Dialog" aria-labelledby="note2Title">
+  <div class="dlg-head">
+    <span class="kicker" data-i18n="notes.n2.tag">Craft</span>
+    <button class="dlg-close" type="button" data-close aria-label="Close">✕</button>
+  </div>
+  <div class="dlg-body">
+    <h2 id="note2Title" data-i18n="notes.n2.title">Designing for a 3G connection</h2>
+    <p data-i18n="notes.n2.p1">Most of the people who open my projects are on a cheap phone with one bar of signal and a data pack that runs out on Friday. That single fact shapes more design decisions than any trend.</p>
+    <p data-i18n="notes.n2.p2">So: no hero video, no four-megabyte font pack, no animation that blocks the first paint. Images lazy-load. Fonts come in two weights instead of six. The page has to be readable before the network decides to be polite.</p>
+    <p data-i18n="notes.n2.p3">Speed is not just a technical metric to me. It is respect. If a student waits eight seconds to see a list of books, I have wasted their time and their data.</p>
+  </div>
+</dialog>
+
+<dialog id="note3Dialog" aria-labelledby="note3Title">
+  <div class="dlg-head">
+    <span class="kicker" data-i18n="notes.n3.tag">Life</span>
+    <button class="dlg-close" type="button" data-close aria-label="Close">✕</button>
+  </div>
+  <div class="dlg-body">
+    <h2 id="note3Title" data-i18n="notes.n3.title">What hall life taught me about shipping</h2>
+    <p data-i18n="notes.n3.p1">I have lived in residential halls since Class 4 — Barishal, then four years at N.S. Kamil, now Room 328 at International Hall. People say growing up away from home takes something from a student. For me it added things I could not have learned in a comfortable room.</p>
+    <p data-i18n="notes.n3.p2">A hall runs on negotiation. Who buys the kettle, who fixes the fan, who wakes whom for Fajr, who talks to the landlord. Nobody calls a meeting. You see a problem, you find the person who can solve it, and you follow up until it is done.</p>
+    <p data-i18n="notes.n3.p3">That is exactly how I ship now: see it, ask, build it, follow up. The last 10% is never glamorous — the mobile check, the broken link, the empty state. Hall life made me the person who does the last 10%.</p>
+  </div>
+</dialog>
+
+<dialog id="lightbox" class="lightbox" aria-label="Image preview">
+  <button class="dlg-close lb-close" type="button" data-close aria-label="Close preview">✕</button>
+  <figure>
+    <img id="lbImg" alt="" decoding="async">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="portfolio.js" defer></script>
+</body>
+</html>
