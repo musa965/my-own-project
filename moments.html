@@ -1,535 +1,1506 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Special Moments & Gallery | Musa Archive</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moments — Mahbubur Rahman Musa</title>
+<meta name="description" content="Campus ambassadorships, summit floors, reunions and the people around them — the visual record of Mahbubur Rahman Musa at Dhaka College, 2025–2026.">
+<meta name="author" content="Mahbubur Rahman Musa">
+<meta name="theme-color" content="#09090b">
+<meta name="color-scheme" content="dark light">
 
-    body {
-      background-color: #0d1117;
-      color: #f0f6fc;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      padding: 40px 20px;
-    }
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moments — Mahbubur Rahman Musa">
+<meta property="og:description" content="Campus ambassadorships, summits, reunions and the people around them — one visual archive.">
+<meta property="og:url" content="https://musa965.github.io/my-own-project/moments.html">
+<meta property="og:image" content="https://musa965.github.io/my-own-project/moments/01-mccsc-ambassador-2026.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moments — Mahbubur Rahman Musa">
+<meta name="twitter:description" content="Every frame from the year — campus, summits, people.">
+<meta name="twitter:image" content="https://musa965.github.io/my-own-project/moments/01-mccsc-ambassador-2026.webp">
 
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
+<link rel="icon" href="https://musa965.github.io/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="https://musa965.github.io/apple-touch-icon.png">
 
-    /* Top Navigation Header */
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 30px;
-    }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    .back-btn {
-      color: #38ef7d;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      border: 1px solid rgba(56, 239, 125, 0.3);
-      padding: 10px 20px;
-      border-radius: 8px;
-      background: rgba(56, 239, 125, 0.05);
-      transition: all 0.3s ease;
-    }
+<style>
+/* ============================================================
+   MUSA — MOMENTS ARCHIVE
+   One page, one link. Built to be edited by hand.
+   Palette matches the portfolio: ink, bone, signal orange.
+   ============================================================ */
 
-    .back-btn:hover {
-      background: #38ef7d;
-      color: #0d1117;
-      transform: translateX(-4px);
-    }
+:root{
+  --bg:#09090b;
+  --bg-2:#0c0c10;
+  --surface:#111116;
+  --surface-2:#17171e;
+  --line:#26262f;
+  --line-soft:#1b1b22;
+  --text:#f3f0e9;
+  --muted:#9a968e;
+  --dim:#67645e;
+  --accent:#ff5a2b;
+  --accent-2:#ff8259;
+  --accent-soft:rgba(255,90,43,.10);
+  --media:#0d0d11;
+  --paper:#f7f3ea;
+  --max:1240px;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;
+  --body:'Inter Tight','Segoe UI',system-ui,-apple-system,sans-serif;
+  --mono:ui-monospace,'SFMono-Regular','Cascadia Mono','JetBrains Mono',Menlo,monospace;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
 
-    .header-title {
-      text-align: center;
-      margin-bottom: 45px;
-    }
+[data-theme="light"]{
+  --bg:#f6f2e9;
+  --bg-2:#f0eadd;
+  --surface:#fcf9f3;
+  --surface-2:#f2ecdf;
+  --line:#ddd4c2;
+  --line-soft:#e8e0d0;
+  --text:#171410;
+  --muted:#6d665a;
+  --dim:#8e8778;
+  --accent:#d8410f;
+  --accent-2:#b83409;
+  --accent-soft:rgba(216,65,15,.08);
+  --media:#e9e2d4;
+  --paper:#fffdf8;
+}
 
-    .header-title h1 {
-      font-size: 2.4rem;
-      color: #f0f6fc;
-      margin-bottom: 8px;
-    }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--body);
+  font-size:16px;line-height:1.6;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  transition:background .35s ease,color .35s ease;
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+::selection{background:var(--accent);color:#0a0a0c}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3,h4{font-weight:700;line-height:1.05}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 26px;position:relative;z-index:3}
+.mono{font-family:var(--mono)}
+.skip{position:fixed;top:-60px;left:16px;z-index:999;background:var(--accent);color:#0a0a0c;padding:10px 16px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
 
-    .header-title h1 span {
-      color: #38ef7d;
-    }
+/* ---------------- Header ---------------- */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:var(--bg);
+  background:color-mix(in srgb,var(--bg) 84%,transparent);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid transparent;transition:border-color .3s,background .3s;
+}
+.site-header.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex:0 0 auto}
+.brand-avatar{
+  width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 34px;
+  border:1px solid var(--line);box-shadow:0 0 0 3px var(--accent-soft);
+  transition:box-shadow .25s,border-color .25s;
+}
+.brand:hover .brand-avatar{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.brand-text{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.02em;line-height:1.05}
+.brand-text .accent{color:var(--accent)}
+.brand-text small{display:block;font-family:var(--mono);font-size:8px;font-weight:400;letter-spacing:2.2px;color:var(--dim);margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{font-size:13px;font-weight:500;color:var(--muted);text-decoration:none;padding:7px 11px;border-radius:999px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-right{display:flex;align-items:center;gap:8px}
+.icon-btn{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--text);transition:border-color .2s,color .2s}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav-ext{
+  display:inline-flex;align-items:center;gap:7px;text-decoration:none;
+  font-family:var(--mono);font-size:10px;letter-spacing:1.1px;text-transform:uppercase;
+  border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--muted);
+  transition:border-color .2s,color .2s,background .2s;
+}
+.nav-ext:hover{border-color:var(--accent);color:var(--accent)}
 
-    .header-title p {
-      color: #8b949e;
-      font-size: 1rem;
-    }
+/* ---------------- Hero ---------------- */
+.hero{position:relative;padding:132px 0 30px;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;top:-260px;right:-180px;width:640px;height:640px;border-radius:50%;
+  background:radial-gradient(circle,var(--accent-soft),transparent 68%);pointer-events:none;
+}
+.eyebrow{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);
+  margin-bottom:26px;
+}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.eyebrow .sep{width:1px;height:11px;background:var(--line)}
+.hero h1{
+  font-family:var(--display);font-weight:800;letter-spacing:-.045em;
+  font-size:clamp(44px,7.2vw,96px);max-width:15ch;
+}
+.hero h1 em{display:block;font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--accent)}
+.hero-sub{max-width:56ch;color:var(--muted);font-size:clamp(15px,1.5vw,18px);margin-top:24px;line-height:1.65}
+.hero-sub strong{color:var(--text);font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+  font-size:13px;font-weight:600;border-radius:999px;padding:12px 20px;
+  border:1px solid var(--line);color:var(--text);
+  transition:transform .2s var(--ease),border-color .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#0a0a0c}
+.btn.primary:hover{background:var(--accent-2);border-color:var(--accent-2)}
+.btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-    /* Premium Photo Gallery Grid */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 22px;
-    }
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;
+}
+.stat{background:var(--bg);padding:20px 4px 20px 18px;transition:background .3s}
+.stat b{display:block;font-family:var(--display);font-size:clamp(26px,3.4vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1}
+.stat b span{color:var(--accent)}
+.stat small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:var(--dim);margin-top:9px}
 
-    .gallery-card {
-      position: relative;
-      background: #161b22;
-      border: 1px solid #30363d;
-      border-radius: 14px;
-      overflow: hidden;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-    }
+/* ---------------- Sections ---------------- */
+.section{padding:78px 0 8px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-bottom:30px}
+.kicker{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.section-title{font-family:var(--display);font-size:clamp(30px,4.2vw,50px);font-weight:700;letter-spacing:-.035em}
+.section-title em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.section-note{max-width:46ch;color:var(--muted);font-size:14px;line-height:1.6}
 
-    .gallery-card:hover {
-      transform: translateY(-6px);
-      border-color: #38ef7d;
-      box-shadow: 0 12px 30px rgba(56, 239, 125, 0.15);
-    }
+/* ---------------- Spotlight ---------------- */
+.spot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.spot{
+  display:flex;flex-direction:column;text-align:left;width:100%;
+  background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  transition:transform .35s var(--ease),border-color .25s,box-shadow .35s;
+}
+.spot:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 24px 50px -30px rgba(0,0,0,.7)}
+.spot-media{position:relative;aspect-ratio:16/10;background:var(--media);padding:16px;display:grid;place-items:center;overflow:hidden}
+.spot-media img{position:absolute;top:16px;left:16px;width:calc(100% - 32px);height:calc(100% - 32px);object-fit:contain;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35));transition:transform .5s var(--ease)}
+.spot:hover .spot-media img{transform:scale(1.025)}
+.spot-flag{
+  position:absolute;top:12px;left:12px;z-index:2;
+  font-family:var(--mono);font-size:9px;letter-spacing:1.2px;text-transform:uppercase;
+  background:var(--accent);color:#0a0a0c;padding:5px 9px;border-radius:999px;font-weight:600;
+}
+.spot-body{padding:18px 20px 20px;border-top:1px solid var(--line-soft)}
+.spot-type{font-family:var(--mono);font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+.spot-title{display:block;font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.015em;margin-top:7px;line-height:1.2}
+.spot-issuer{display:block;color:var(--muted);font-size:12.5px;margin-top:5px}
+.spot-foot{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-family:var(--mono);font-size:10px;color:var(--dim)}
+.spot-foot .go{color:var(--accent)}
 
-    .gallery-img-wrapper {
-      position: relative;
-      width: 100%;
-      height: 240px;
-      background: #010409;
-      overflow: hidden;
-    }
+/* ---------------- Toolbar ---------------- */
+.archive{scroll-margin-top:90px}
+.tools{
+  position:sticky;top:66px;z-index:40;
+  background:var(--bg);
+  background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+  padding:14px 0;margin-bottom:26px;
+}
+.tools-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.search{
+  display:flex;align-items:center;gap:9px;flex:1 1 240px;min-width:200px;
+  border:1px solid var(--line);border-radius:999px;padding:9px 15px;background:var(--surface);
+  transition:border-color .2s;
+}
+.search:focus-within{border-color:var(--accent)}
+.search svg{width:15px;height:15px;fill:none;stroke:var(--dim);stroke-width:2;stroke-linecap:round;flex:0 0 auto}
+.search input{width:100%;background:none;border:0;outline:0;color:var(--text);font-size:13px}
+.search input::placeholder{color:var(--dim)}
+.search kbd{font-family:var(--mono);font-size:9px;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:1px 5px;flex:0 0 auto}
+.count{font-family:var(--mono);font-size:10px;letter-spacing:.6px;color:var(--dim);white-space:nowrap}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.chip{
+  font-size:12px;font-weight:500;color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:6px 12px;transition:all .2s;white-space:nowrap;
+}
+.chip span{font-family:var(--mono);font-size:9.5px;color:var(--dim);margin-left:5px}
+.chip:hover{color:var(--text);border-color:var(--muted)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#0a0a0c}
+.chip.active span{color:rgba(10,10,12,.6)}
 
-    .gallery-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      display: block;
-      transition: transform 0.5s ease;
-    }
+/* ---------------- Grid ---------------- */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;overflow:hidden;transition:transform .3s var(--ease),border-color .25s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 20px 40px -30px rgba(0,0,0,.65)}
+.card-main{display:flex;flex-direction:column;text-align:left;width:100%;padding:0}
+.card-media{position:relative;aspect-ratio:4/3;background:var(--media);padding:15px;display:grid;place-items:center;overflow:hidden}
+.card-media img{position:absolute;top:15px;left:15px;width:calc(100% - 30px);height:calc(100% - 30px);object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,.3));transition:transform .45s var(--ease)}
+.card:hover .card-media img{transform:scale(1.03)}
+.card-star{position:absolute;top:10px;right:10px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(255,90,43,.92);color:#0a0a0c;font-size:11px}
+.card-body{padding:15px 17px 13px;border-top:1px solid var(--line-soft)}
+.card-type{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:9px;letter-spacing:1.3px;text-transform:uppercase;color:var(--accent)}
+.card-type .yr{color:var(--dim);letter-spacing:.8px}
+.card-title{display:block;font-family:var(--display);font-size:16.5px;font-weight:700;letter-spacing:-.01em;line-height:1.25;margin-top:8px}
+.card-issuer{display:block;color:var(--muted);font-size:12px;line-height:1.45;margin-top:5px}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 17px 13px;margin-top:auto;font-family:var(--mono);font-size:9.5px;color:var(--dim);
+}
+.card-foot .tags{display:flex;gap:5px;flex-wrap:wrap;overflow:hidden;max-height:20px}
+.card-foot .tag{border:1px solid var(--line);border-radius:4px;padding:1px 5px;white-space:nowrap;color:var(--dim)}
+.card-foot a.verify-link{color:var(--accent);text-decoration:none;white-space:nowrap;font-weight:600}
+.card-foot a.verify-link:hover{text-decoration:underline}
+.card-foot .doc{white-space:nowrap}
 
-    .gallery-card:hover .gallery-img {
-      transform: scale(1.08);
-    }
+.empty{grid-column:1/-1;text-align:center;padding:70px 20px;border:1px dashed var(--line);border-radius:16px}
+.empty b{display:block;font-family:var(--display);font-size:22px;margin-bottom:6px}
+.empty p{color:var(--muted);font-size:14px;margin-bottom:18px}
 
-    /* Hover Overlay & Caption */
-    .card-overlay {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: linear-gradient(to top, rgba(13, 17, 23, 0.95), transparent);
-      padding: 20px 16px 16px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+/* ---------------- Verified ---------------- */
+.verified-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ver{
+  display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);
+  border-radius:16px;padding:18px;transition:transform .3s var(--ease),border-color .25s;
+}
+.ver:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.ver-media{position:relative;width:132px;flex:0 0 132px;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--paper);display:block}
+.ver-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ver-body{min-width:0}
+.ver-kicker{font-family:var(--mono);font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent)}
+.ver-title{font-family:var(--display);font-size:17px;font-weight:700;line-height:1.2;margin-top:5px}
+.ver-issuer{color:var(--muted);font-size:12px;margin-top:4px}
+.ver-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:12px;font-weight:600;color:var(--accent);text-decoration:none}
+.ver-link:hover{text-decoration:underline}
+.ver-link svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-    .tag {
-      align-self: flex-start;
-      background: rgba(56, 239, 125, 0.15);
-      border: 1px solid rgba(56, 239, 125, 0.4);
-      color: #38ef7d;
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 4px;
-      backdrop-filter: blur(4px);
-    }
+/* ---------------- Contact ---------------- */
+.contact{border-top:1px solid var(--line);margin-top:80px;padding:64px 0 42px}
+.contact-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.contact h2{font-family:var(--display);font-size:clamp(28px,3.8vw,46px);letter-spacing:-.035em;max-width:16ch}
+.contact h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)}
+.contact p{color:var(--muted);font-size:14px;max-width:44ch;margin-top:10px}
+.contact-actions{display:flex;gap:9px;flex-wrap:wrap}
+.wa-ico{width:16px;height:16px;fill:currentColor;stroke:none}
 
-    .card-caption {
-      color: #f0f6fc;
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-top: 2px;
-    }
+/* ---------------- Footer ---------------- */
+.site-footer{border-top:1px solid var(--line-soft);padding:22px 0 30px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.5px;color:var(--dim)}
+.foot a{text-decoration:none;color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap}
 
-    .card-date {
-      color: #8b949e;
-      font-size: 0.78rem;
-    }
+/* ---------------- Lightbox ---------------- */
+.lb{position:fixed;inset:0;z-index:300;display:none}
+.lb.open{display:block}
+.lb-backdrop{position:absolute;inset:0;background:rgba(4,4,6,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.lb-panel{
+  position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.85fr);
+  width:min(1280px,calc(100vw - 40px));height:min(820px,calc(100dvh - 40px));
+  margin:20px auto;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:0 40px 120px -40px rgba(0,0,0,.9);
+  animation:lbIn .28s var(--ease);
+}
+@keyframes lbIn{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+.lb-media{position:relative;background:#08080a;display:grid;place-items:center;padding:26px;min-height:0}
+.lb-media img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+.lb-nav{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;
+  display:grid;place-items:center;font-size:22px;line-height:1;transition:background .2s,opacity .2s;
+  box-shadow:0 6px 24px rgba(0,0,0,.45);
+}
+.lb-nav:hover{background:rgba(255,255,255,.16)}
+.lb-nav[disabled]{opacity:.25;pointer-events:none}
+.lb-nav.prev{left:14px}.lb-nav.next{right:14px}
+.lb-count{position:absolute;left:16px;bottom:14px;font-family:var(--mono);font-size:10px;letter-spacing:1px;color:rgba(255,255,255,.55)}
+.lb-info{padding:34px 30px 26px;overflow-y:auto;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.lb-cat{font-family:var(--mono);font-size:9.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}
+.lb-title{font-family:var(--display);font-size:clamp(22px,2.4vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-top:10px}
+.lb-issuer{color:var(--muted);font-size:13px;margin-top:8px}
+.lb-desc{color:var(--muted);font-size:13.5px;line-height:1.65;margin-top:18px}
+.lb-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.lb-tag{font-family:var(--mono);font-size:9px;letter-spacing:.4px;border:1px solid var(--line);border-radius:4px;padding:3px 7px;color:var(--dim)}
+.lb-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line-soft)}
+.lb-meta dt{font-family:var(--mono);font-size:8.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--dim)}
+.lb-meta dd{font-size:12.5px;margin-top:3px}
+.lb-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:24px}
+.lb-btn{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;
+  border:1px solid var(--line);border-radius:999px;padding:9px 14px;text-decoration:none;color:var(--text);
+  transition:border-color .2s,color .2s,background .2s;
+}
+.lb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lb-btn.solid{background:var(--accent);border-color:var(--accent);color:#0a0a0c}
+.lb-btn.solid:hover{background:var(--accent-2);border-color:var(--accent-2);color:#0a0a0c}
+.lb-close{
+  position:absolute;top:12px;right:12px;z-index:2;width:36px;height:36px;border-radius:50%;
+  background:rgba(10,10,12,.7);border:1px solid rgba(255,255,255,.16);color:#fff;
+  display:grid;place-items:center;font-size:19px;line-height:1;
+}
+.lb-close:hover{background:var(--accent);border-color:var(--accent);color:#0a0a0c}
+.lb-info .lb-close{top:14px;right:14px;background:var(--surface-2);border-color:var(--line);color:var(--muted)}
+@media (min-width:861px){.lb-media>.lb-close{display:none}}
+[hidden]{display:none!important}
 
-    /* Lightbox Modal */
-    .modal {
-      display: none;
-      position: fixed;
-      top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(0, 0, 0, 0.92);
-      justify-content: center;
-      align-items: center;
-      z-index: 1000;
-      padding: 20px;
-    }
+/* ---------------- Reveal ---------------- */
+[data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  [data-reveal]{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
 
-    .modal img {
-      max-width: 90%;
-      max-height: 85vh;
-      border-radius: 10px;
-      border: 2px solid #38ef7d;
-      box-shadow: 0 0 35px rgba(56, 239, 125, 0.3);
-      object-fit: contain;
-    }
+/* ---------------- Responsive ---------------- */
+@media (max-width:1020px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .spot-grid{grid-template-columns:1fr 1fr}
+  .spot:first-child{grid-column:1/-1}
+  .spot:first-child .spot-media{aspect-ratio:21/9}
+  .verified-grid{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .hero{padding-top:116px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3),.stat:nth-child(4){border-top:1px solid var(--line)}
+  .tools{top:66px}
+  .lb-panel{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;height:calc(100dvh - 20px);width:calc(100vw - 20px);margin:10px auto}
+  .lb-media{padding:16px 16px 6px}
+  .lb-info{border-left:0;border-top:1px solid var(--line);max-height:46dvh;padding:22px 22px 20px}
+  .lb-title{font-size:22px}
+  .lb-desc{margin-top:12px}
+  .lb-meta{margin-top:16px;padding-top:14px}
+  .lb-actions{padding-top:18px}
+  .lb-close{left:16px;right:auto;top:16px}
+  .lb-info .lb-close{display:none}
+}
+@media (max-width:620px){
+  .container{padding:0 18px}
+  .grid{grid-template-columns:1fr}
+  .spot-grid{grid-template-columns:1fr}
+  .spot:first-child{grid-column:auto}
+  .spot:first-child .spot-media{aspect-ratio:16/10}
+  .section{padding:58px 0 6px}
+  .hero{padding-top:104px}
+  .stats{margin-top:40px}
+  .stat{padding:16px 2px 16px 12px}
+  .section-head{margin-bottom:22px}
+  .ver{flex-direction:column;align-items:flex-start}
+  .ver-media{width:100%;flex:auto;aspect-ratio:16/9}
+  .contact{padding:48px 0 34px}
+  .search kbd{display:none}
+  .lb-info{max-height:50dvh}
+  .tools-row{flex-direction:column;align-items:stretch;gap:6px}
+  .count{text-align:right}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin:10px -18px 0;padding:0 18px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto}
+}
 
-    .close-modal {
-      position: absolute;
-      top: 20px;
-      right: 35px;
-      color: #38ef7d;
-      font-size: 2.5rem;
-      cursor: pointer;
-      font-weight: bold;
-    }
-  </style>
+/* ============================================================
+   GALLERY OVERRIDES — photographs, not documents
+   ============================================================ */
+.card-media,.spot-media{padding:0}
+.card-media img,.spot-media img{top:0;left:0;width:100%;height:100%;object-fit:contain;filter:none;background:linear-gradient(180deg,#101018,#0a0a0e)}
+.card-media{aspect-ratio:4/3}
+.spot:first-child .spot-media{aspect-ratio:16/10}
+
+/* ---- always-there way back to the portfolio ---- */
+.back-float{
+  position:fixed;left:18px;bottom:18px;z-index:95;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 16px 11px 14px;border-radius:999px;
+  font-family:var(--mono);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;
+  background:color-mix(in srgb,var(--surface) 86%,transparent);
+  border:1px solid var(--line);color:var(--text);text-decoration:none;
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  box-shadow:0 18px 40px -22px rgba(0,0,0,.85);
+  transition:border-color .2s,color .2s,transform .2s;
+}
+.back-float svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.back-float:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+@media (max-width:600px){.back-float{left:12px;bottom:12px;padding:10px 14px 10px 12px;font-size:9px;letter-spacing:1.2px}}
+@media print{.back-float{display:none}}
+</style>
 </head>
 <body>
+<a class="skip" href="#archive">
+<a class="back-float" href="index.html" aria-label="Back to the portfolio">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Portfolio
+</a>
+Skip to the gallery</a>
 
-  <div class="container">
-    <!-- Navigation -->
-    <div class="top-bar">
-      <a href="index.html" class="back-btn">← Back to Portfolio</a>
-    </div>
-
-    <!-- Header Title -->
-    <div class="header-title">
-      <h1>Special <span>Moments & Gallery</span></h1>
-      <p>A visual archive of campus programs, leadership events, awards, and memorable moments.</p>
-    </div>
-
-    <!-- Gallery Grid -->
-    <div class="gallery-grid">
-
-      <!-- Moment 1: Leading Class Design -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/HpRgbB78/Screenshot-2026-10-18-022049.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/HpRgbB78/Screenshot-2026-10-18-022049.png" alt="Leading Class Design" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Leadership</span>
-            <div class="card-caption">Leading Class Design & Interactive Session</div>
-            <div class="card-date">Academic Life</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 2: Special Achievement Moment -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/GfRnCYDg/Screenshot-2026-10-18-022149.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/GfRnCYDg/Screenshot-2026-10-18-022149.png" alt="Special Achievement" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Achievement</span>
-            <div class="card-caption">Proud Achievement & Honors Moment</div>
-            <div class="card-date">Recognition</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 3: Special Achievement with Mam -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/C32XjVJy/Screenshot-2026-10-18-021233.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/C32XjVJy/Screenshot-2026-10-18-021233.png" alt="Best Achievement with Mam" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Honors</span>
-            <div class="card-caption">Special Achievement Honor with Teacher</div>
-            <div class="card-date">Academic Memory</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 4: CA Program -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/whGq58By/Screenshot-2026-10-18-015020.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/whGq58By/Screenshot-2026-10-18-015020.png" alt="CA Program" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Event</span>
-            <div class="card-caption">CA Program & Session Highlights</div>
-            <div class="card-date">Campus Event</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 5: Eco Warriors Fest (Dhaka College) -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/CsKn6bqg/Screenshot-2026-10-18-015036.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/CsKn6bqg/Screenshot-2026-10-18-015036.png" alt="Eco Warriors Fest DC" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Dhaka College</span>
-            <div class="card-caption">Eco Warriors Fest at Dhaka College</div>
-            <div class="card-date">Campus Life</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 6: Campus Cleaning Program -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/J8W0Zs1/Screenshot-2026-10-18-015050.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/J8W0Zs1/Screenshot-2026-10-18-015050.png" alt="Campus Cleaning Program" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Social Work</span>
-            <div class="card-caption">Campus Cleaning Drive & Social Service</div>
-            <div class="card-date">Volunteer Activity</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 7: Eco Warriors Program -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/93rmBHp3/Screenshot-2026-10-18-015526.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/93rmBHp3/Screenshot-2026-10-18-015526.png" alt="Eco Warriors Main Program" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Environment</span>
-            <div class="card-caption">Eco Warriors Main Event Program</div>
-            <div class="card-date">Club Highlights</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 8: DCCC Cultural Fest Volunteer -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/DjRTx5r/Screenshot-2026-10-18-021257.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/DjRTx5r/Screenshot-2026-10-18-021257.png" alt="DCCC Volunteer Moment" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Volunteer</span>
-            <div class="card-caption">DCCC National Cultural Fiesta Leadership</div>
-            <div class="card-date">Active Volunteer</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 9: Olympiad Participation Moment -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/SX3LjCjZ/Screenshot-2026-10-18-021340.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/SX3LjCjZ/Screenshot-2026-10-18-021340.png" alt="Olympiad Moment" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Olympiad</span>
-            <div class="card-caption">National Olympiad Event Moment</div>
-            <div class="card-date">Competition</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 10: Quiz Fest Event -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/dsfHhJnn/Screenshot-2026-10-18-015638.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/dsfHhJnn/Screenshot-2026-10-18-015638.png" alt="Quiz Fest Event" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Quiz Fest</span>
-            <div class="card-caption">National Quiz Carnival & Competition</div>
-            <div class="card-date">Academic Fest</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 11: Guidance Fest Program -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/4ZtTx8Mg/Screenshot-2026-10-18-015400.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/4ZtTx8Mg/Screenshot-2026-10-18-015400.png" alt="Guidance Fest Program" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Guidance</span>
-            <div class="card-caption">Career Guidance & Seminar Event</div>
-            <div class="card-date">Academic Session</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 12: Dhaka College Gallery View -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/mVyrF8MC/Screenshot-2026-10-18-015254.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/mVyrF8MC/Screenshot-2026-10-18-015254.png" alt="Dhaka College Gallery View" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Dhaka College</span>
-            <div class="card-caption">Dhaka College Gallery & Moments</div>
-            <div class="card-date">Campus Memories</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 13: RETINA Reception Moment -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/FqLYxKyw/Screenshot-2026-10-18-015314.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/FqLYxKyw/Screenshot-2026-10-18-015314.png" alt="RETINA Reception Moment" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Reception</span>
-            <div class="card-caption">RETINA Student Reception & Honor</div>
-            <div class="card-date">Stage Moment</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 14: Chhatrashibir Program Moment -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/BVtw4Y3j/Screenshot-2026-10-18-015343.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/BVtw4Y3j/Screenshot-2026-10-18-015343.png" alt="Chhatrashibir Program" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Event</span>
-            <div class="card-caption">Student Reception Program Highlight</div>
-            <div class="card-date">Honors Event</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 15: Campus Life Moment -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/QvGS1jmy/Screenshot-2026-10-18-021318.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/QvGS1jmy/Screenshot-2026-10-18-021318.png" alt="Student Celebration Moment" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Memories</span>
-            <div class="card-caption">Memorable Campus Life Celebration</div>
-            <div class="card-date">Memorable Event</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 16: Youth Summit Moment -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/5ggVHqnJ/20261026-131326.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/5ggVHqnJ/20261026-131326.jpg" alt="Youth Summit" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Youth Summit</span>
-            <div class="card-caption">Youth Summit Event Moment</div>
-            <div class="card-date">Event Highlight</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 17: Youth Summit with Fahat Bhai -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/35QDq1B1/20261026-140106.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/35QDq1B1/20261026-140106.jpg" alt="Youth Summit with Fahat Bhai" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Youth Summit</span>
-            <div class="card-caption">Youth Summit (with Fahat Bhai)</div>
-            <div class="card-date">Special Moment</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 18: Youth Summit with Treasure Hunt Team -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/Mz1cBXD/20261026-193248.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/Mz1cBXD/20261026-193248.jpg" alt="Youth Summit with Treasure Hunt Team" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Team</span>
-            <div class="card-caption">Youth Summit (with Treasure Hunt Team)</div>
-            <div class="card-date">Group Photo</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 19: Youth Summit with Blue Jence -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/35YmYFyq/IMG-5872.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/35YmYFyq/IMG-5872.jpg" alt="Youth Summit with Blue Jence" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Youth Summit</span>
-            <div class="card-caption">Youth Summit (with Blue Jence)</div>
-            <div class="card-date">Event Moment</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 20: Youth Summit Stage Highlight -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/5xj36svp/20261026-193137.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/5xj36svp/20261026-193137.jpg" alt="Youth Summit Highlight" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Youth Summit</span>
-            <div class="card-caption">Youth Summit Stage Highlight</div>
-            <div class="card-date">Summit Moment</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 21: Amaze Y CHES Campus Ambassador -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/S4CDXg3m/Screenshot-2026-11-09-014947.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/S4CDXg3m/Screenshot-2026-11-09-014947.png" alt="Amaze Y CHES CA" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Ambassador</span>
-            <div class="card-caption">Amaze Y CHES Campus Ambassador</div>
-            <div class="card-date">Leadership</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 22: DCCC Co-Organizer -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/G3J3gsny/Whats-App-Image-2026-10-29-at-7-52-01-PM.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/G3J3gsny/Whats-App-Image-2026-10-29-at-7-52-01-PM.jpg" alt="DCCC Co-Organizer" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">DCCC</span>
-            <div class="card-caption">DCCC Co-Organizer Recognition</div>
-            <div class="card-date">Leadership & Organizing</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 23: Summit as a Speaker -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/zTnBsjGJ/DSC-0081.jpg')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/zTnBsjGJ/DSC-0081.jpg" alt="Summit Speaker" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Speaker</span>
-            <div class="card-caption">Summit Speaking Session</div>
-            <div class="card-date">Keynote Moment</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 24: DCCC Volunteer -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/s9gCs924/Screenshot-2026-10-18-024615.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/s9gCs924/Screenshot-2026-10-18-024615.png" alt="DCCC Volunteer" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Volunteer</span>
-            <div class="card-caption">DCCC Volunteer Moment</div>
-            <div class="card-date">Campus Activity</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Moment 25: With Shibir Leader -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/zWWTPyCL/Screenshot-2026-10-18-021955.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/zWWTPyCL/Screenshot-2026-10-18-021955.png" alt="With Shibir Leader" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Meeting</span>
-            <div class="card-caption">Moment with Shibir Leader</div>
-            <div class="card-date">Special Event</div>
-          </div>
-        </div>
-      </div>
-      <!-- Moment 26: Youth Summit with Abdur Rahman Bhai -->
-      <div class="gallery-card" onclick="openModal('https://i.ibb.co.com/xKxzxBCm/Screenshot-2026-10-29-011917.png')">
-        <div class="gallery-img-wrapper">
-          <img src="https://i.ibb.co.com/xKxzxBCm/Screenshot-2026-10-29-011917.png" alt="Youth Summit with Abdur Rahman Bhai" class="gallery-img">
-          <div class="card-overlay">
-            <span class="tag">Youth Summit</span>
-            <div class="card-caption">Youth Summit (with Abdur Rahman Bhai)</div>
-            <div class="card-date">Event Highlight</div>
-          </div>
-        </div>
-      </div>
-
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="Musa — top of page">
+      <img class="brand-avatar" src="avatar.webp" alt="Mahbubur Rahman Musa" width="34" height="34" loading="eager" decoding="async">
+      <span class="brand-text">musa<span class="accent">.</span><small>MOMENTS — 2026</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#spotlight">Spotlight</a>
+      <a href="#archive">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="certificates.html">Credentials ↗</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true"></svg>
+      </button>
+      <a class="nav-ext" href="index.html">&larr; Portfolio</a>
     </div>
   </div>
+</header>
 
-  <!-- Lightbox Modal -->
-  <div id="imageModal" class="modal" onclick="closeModal()">
-    <span class="close-modal">&times;</span>
-    <img id="modalImg" src="" alt="Special Moment View">
+<main id="top">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow" data-reveal>
+        <span class="dot"></span><span>Visual archive</span>
+        <span class="sep"></span><span>2025 — 2026</span>
+        <span class="sep"></span><span>Dhaka, Bangladesh</span>
+      </div>
+      <h1 data-reveal>The year, <em>in frames.</em></h1>
+      <p class="hero-sub" data-reveal>
+        Campus ambassadorships, summit floors, reunion mornings and the people who made them worth remembering —
+        the visual record of <strong>Mahbubur Rahman Musa</strong> at Dhaka College, kept in one place.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn primary" href="#archive">Browse the gallery
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+        </a>
+        <a class="btn" href="certificates.html">Credential archive
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+        <a class="btn" href="index.html">&larr; Portfolio
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+
+      <div class="stats" data-reveal>
+        <div class="stat"><b data-stat="total">47</b><small>Photographs</small></div>
+        <div class="stat"><b>4</b><small>Campus ambassador roles</small></div>
+        <div class="stat"><b>11</b><small>Summits &amp; festivals</small></div>
+        <div class="stat"><b>2025<span>→</span>26</b><small>One season</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPOTLIGHT ==================== -->
+  <section class="section" id="spotlight">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="kicker">01 — Spotlight</div>
+          <h2 class="section-title">The frames that <em>opened doors.</em></h2>
+        </div>
+        <p class="section-note">The frames that say the most — three ambassadorships, one campus lead and a national festival floor.</p>
+      </div>
+      <div class="spot-grid" id="spotGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ARCHIVE ==================== -->
+  <section class="section archive" id="archive">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <div class="kicker">02 — The full gallery</div>
+          <h2 class="section-title">Every frame, <em>in order.</em></h2>
+        </div>
+        <p class="section-note">Campus ambassadorships first, then summit floors, campus life and the quiet in-between days. Click any frame to open it full-size.</p>
+      </div>
+
+      <div class="tools">
+        <div class="tools-row">
+          <label class="search" for="q">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="q" type="search" placeholder="Search a place, event or year…" autocomplete="off" spellcheck="false">
+            <kbd>/</kbd>
+          </label>
+          <span class="count" id="countText">47 photographs</span>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="grid" id="grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div data-reveal>
+        <h2>Need a frame, or a <em>credit?</em></h2>
+        <p>High-resolution originals are available for club pages, press write-ups and event reports. Email reaches me fastest.</p>
+      </div>
+      <div class="contact-actions" data-reveal>
+        <a class="btn primary" href="mailto:mahbuburrahmanmusa99@gmail.com">Email me
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+        </a>
+        <a class="btn" href="https://wa.me/8801737844314" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
+          <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.69 8.2-8.24 8.2Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/mahbubur-rahman-musa-40084344b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <span>© 2026 Mahbubur Rahman Musa · Room 328, International Hall, Dhaka College</span>
+    <span class="foot-links">
+      <a href="">Portfolio</a>
+      <a href="certificates.html">Credentials</a>
+      <a href="mailto:mahbuburrahmanmusa99@gmail.com">Email</a>
+    </span>
   </div>
+</footer>
 
-  <script>
-    function openModal(imgSrc) {
-      document.getElementById('modalImg').src = imgSrc;
-      document.getElementById('imageModal').style.display = 'flex';
-    }
+<!-- ==================== LIGHTBOX ==================== -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+  <div class="lb-backdrop" data-close></div>
+  <div class="lb-panel">
+    <div class="lb-media">
+      <img id="lbImg" alt="">
+      <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+      <button class="lb-nav next" id="lbNext" type="button" aria-label="Next photo">›</button>
+      <div class="lb-count" id="lbCount">01 / 47</div>
+      <button class="lb-close" type="button" data-close aria-label="Close viewer">×</button>
+    </div>
+    <aside class="lb-info">
+      <button class="lb-close" type="button" data-close aria-label="Close viewer">×</button>
+      <div class="lb-cat" id="lbCat"></div>
+      <h3 class="lb-title" id="lbTitle"></h3>
+      <p class="lb-issuer" id="lbIssuer"></p>
+      <p class="lb-desc" id="lbDesc"></p>
+      <div class="lb-tags" id="lbTags"></div>
+      <dl class="lb-meta">
+        <div><dt>Captured</dt><dd id="lbDate"></dd></div>
+        <div><dt>Setting</dt><dd id="lbType"></dd></div>
+      </dl>
+      <div class="lb-actions">
+        <a class="lb-btn solid" id="lbVerify" href="#" target="_blank" rel="noopener" hidden>Verify online ↗</a>
+        <a class="lb-btn" id="lbOpen" href="#" target="_blank" rel="noopener">Open full image ↗</a>
+        <a class="lb-btn" id="lbDl" href="#" download>Download</a>
+        <button class="lb-btn" id="lbCopy" type="button">Copy link</button>
+        <button class="lb-btn" id="lbShare" type="button">Share</button>
+      </div>
+    </aside>
+  </div>
+</div>
 
-    function closeModal() {
-      document.getElementById('imageModal').style.display = 'none';
+<script>
+/* ============================================================
+   1. THE DATA
+   ------------------------------------------------------------
+   TO ADD A PHOTO
+   • Drop its image in  moments/  (webp or jpg, about 1400px wide)
+   • Copy one block below and change the fields
+   • Save — the grid, counters, filters and lightbox all update
+
+   Order in this list = order on the page. Keep the ambassador
+   frames on top; they are the first thing people should see.
+
+   cat: ambassador | summit | campus | people | portrait
+   ============================================================ */
+const MOMENTS = [
+  /* ------------------------------------------------------------
+     ORDER MATTERS. The first entries appear first in the grid.
+     Campus ambassadorships stay on top, then the summits,
+     then campus life, then portraits.
+     ------------------------------------------------------------ */
+  {
+    id: "mccsc-ambassador-2026",
+    title: "MCCSC Mind Park — Campus Ambassador",
+    place: "4th MCCSC Mind Park Science Expo '26",
+    date: "October 2026",
+    year: "2026",
+    cat: "ambassador",
+    featured: true,
+    flag: "Ambassador",
+    desc: "Selected as the Dhaka College campus ambassador for the 4th Mind Park Science Expo, representing the college across the capital's science circuit.",
+    tags: ["Campus ambassador", "Science expo", "Dhaka College"],
+    img: "moments/01-mccsc-ambassador-2026.webp"
+  },
+  {
+    id: "bso-campus-lead",
+    title: "BSO Season-4 — Campus Lead",
+    place: "Bangladesh Space Olympiad · Future Explorers Club",
+    date: "2026",
+    year: "2026",
+    cat: "ambassador",
+    featured: true,
+    flag: "Campus lead",
+    desc: "Campus Lead for Bangladesh Space Olympiad Season 4 — running the Dhaka College drive, from briefings to registrations.",
+    tags: ["Campus lead", "Space olympiad", "Outreach"],
+    img: "moments/02-bso-campus-lead.webp"
+  },
+  {
+    id: "brain-battle-ambassador",
+    title: "National Brain Battle — Campus Ambassador",
+    place: "Bafsk & BDOS · Season 3",
+    date: "2026",
+    year: "2026",
+    cat: "ambassador",
+    desc: "Campus ambassador for the National Brain Battle quiz season, carrying the Dhaka College banner into the inter-college rounds.",
+    tags: ["Campus ambassador", "Quiz", "National"],
+    img: "moments/03-brain-battle-ambassador.webp"
+  },
+  {
+    id: "amaze-chess-ambassador",
+    title: "Amaze Youth Chess — Campus Ambassador",
+    place: "Amaze Youth Chess Tournament 2027",
+    date: "2026",
+    year: "2026",
+    cat: "ambassador",
+    desc: "Campus ambassador for the Amaze Youth Chess Tournament, bringing first-time players from the hall into competitive chess.",
+    tags: ["Campus ambassador", "Chess", "Youth"],
+    img: "moments/04-amaze-chess-ambassador.webp"
+  },
+  {
+    id: "fiesta-stage-group-2026",
+    title: "4th DCCC National Cultural Fiesta",
+    place: "Dhaka College Cultural Club",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    featured: true,
+    flag: "Co-organizer",
+    desc: "The closing frame of the 4th DCCC National Cultural Fiesta — the full volunteer and organizer floor on stage after three days of programming.",
+    tags: ["Festival", "Co-organizer", "Volunteer floor"],
+    img: "moments/05-fiesta-stage-group-2026.webp"
+  },
+  {
+    id: "fiesta-crew-suites",
+    title: "The fiesta crew, suited up",
+    place: "Dhaka College Cultural Club",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "The segment team minutes before the doors opened — badges on, suits pressed, radios checked.",
+    tags: ["Festival", "Team", "Backstage"],
+    img: "moments/06-fiesta-crew-suites.webp"
+  },
+  {
+    id: "hall-selfie-group",
+    title: "Hall friends, one frame",
+    place: "International Hall, Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "people",
+    desc: "Half of International Hall in a single selfie after a late-night programme run.",
+    tags: ["International Hall", "Friends", "Room 328"],
+    img: "moments/07-hall-selfie-group.webp"
+  },
+  {
+    id: "classroom-family",
+    title: "Science-8, last bench to first",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "The class section that started it all — a full room and one very patient teacher.",
+    tags: ["Class section", "Science", "Dhaka College"],
+    img: "moments/08-classroom-family.webp"
+  },
+  {
+    id: "fiesta-poster-2026",
+    title: "Fiesta official frame",
+    place: "4th DCCC National Cultural Fiesta",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "The official delegate frame from the 4th DCCC National Cultural Fiesta campaign.",
+    tags: ["Festival", "Campaign", "Delegate"],
+    img: "moments/09-fiesta-poster-2026.webp"
+  },
+  {
+    id: "reunion-road-topi",
+    title: "Grand Reunion morning",
+    place: "DCAA Grand Reunion 2026",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Reunion morning on the road outside campus — topi on, batch badge around the neck.",
+    tags: ["Reunion", "DCAA", "Dhaka College"],
+    img: "moments/10-reunion-road-topi.webp"
+  },
+  {
+    id: "dcaa-reunion-crew",
+    title: "Reunion crew",
+    place: "DCAA Grand Reunion 2026",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "The reunion banner and the six people who made the morning worth the walk.",
+    tags: ["Reunion", "Friends", "DCAA"],
+    img: "moments/11-dcaa-reunion-crew.webp"
+  },
+  {
+    id: "portrait-suit-college",
+    title: "In front of the red building",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "portrait",
+    desc: "Formal day at the college — the frame that ended up on every profile.",
+    tags: ["Portrait", "Formal", "Dhaka College"],
+    img: "moments/12-portrait-suit-college.webp"
+  },
+  {
+    id: "portrait-white-shirt",
+    title: "A regular campus morning",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "portrait",
+    desc: "No event, no badge — just a Wednesday outside the academic building.",
+    tags: ["Portrait", "Campus", "Everyday"],
+    img: "moments/13-portrait-white-shirt.webp"
+  },
+  {
+    id: "panjabi-gift-day",
+    title: "Eid morning, gifts in hand",
+    place: "Rajapur, Jhalakati",
+    date: "2026",
+    year: "2026",
+    cat: "people",
+    desc: "Home for Eid — the two people who have known me longest, flowers and gift bags in hand.",
+    tags: ["Home", "Family", "Rajapur"],
+    img: "moments/14-panjabi-gift-day.webp"
+  },
+  {
+    id: "madrasah-desk",
+    title: "The desk that started it",
+    place: "Jhalakati N.S. Kamil Madrasah",
+    date: "2025",
+    year: "2025",
+    cat: "people",
+    desc: "The classroom where the Dakhil years happened — bees on the wall, a hadith frame, and a yellow desk.",
+    tags: ["Madrasah", "Dakhil", "Jhalakati"],
+    img: "moments/15-madrasah-desk.webp"
+  },
+  {
+    id: "reception-stage-2026",
+    title: "GPA-5 reception stage",
+    place: "Jhalakati",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "The A+ reception stage — invited back as a guest speaker for the batch that followed.",
+    tags: ["Reception", "Stage", "Jhalakati"],
+    img: "moments/16-reception-stage-2026.webp"
+  },
+  {
+    id: "stadium-sayed",
+    title: "Sher-e-Bangla, first row",
+    place: "Mirpur, Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "A match day at the national stadium — college lanyard, empty stands behind, full house below.",
+    tags: ["Stadium", "Dhaka", "Match day"],
+    img: "moments/17-stadium-sayed.webp"
+  },
+  {
+    id: "stadium-wide",
+    title: "The ground from the stands",
+    place: "Mirpur, Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Same afternoon, wider frame — the pitch, the floodlights and a very good sky.",
+    tags: ["Stadium", "Dhaka", "Afternoon"],
+    img: "moments/18-stadium-wide.webp"
+  },
+  {
+    id: "leading-class-design",
+    title: "Leading a class design session",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Taking the floor for a design and interaction session — the same room where I first learned to explain an idea out loud.",
+    tags: ["Class session", "Teaching", "Dhaka College"],
+    img: "moments/legacy-01-leading-class-design-interactive-session.webp"
+  },
+  {
+    id: "proud-achievement-honors",
+    title: "Proud achievement, honours moment",
+    place: "Dhaka College",
+    date: "2025",
+    year: "2025",
+    cat: "campus",
+    desc: "The KNOWN THYSELF arch at the college gate — one of the frames from the year the work started to add up.",
+    tags: ["Recognition", "Dhaka College", "Milestone"],
+    img: "moments/legacy-02-proud-achievement-honors-moment.webp"
+  },
+  {
+    id: "honor-with-teacher",
+    title: "Honour with my teacher",
+    place: "Dhaka College",
+    date: "2025",
+    year: "2025",
+    cat: "campus",
+    desc: "A quiet handshake with the teacher who kept pushing the science work further than the syllabus asked.",
+    tags: ["Teacher", "Recognition", "Dhaka College"],
+    img: "moments/legacy-03-special-achievement-honor-with-teacher.webp"
+  },
+  {
+    id: "eco-warriors-fest",
+    title: "Eco Warriors Fest",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "The Eco Warriors festival floor — environment-first programming run entirely by students.",
+    tags: ["Eco Warriors", "Festival", "Environment"],
+    img: "moments/legacy-05-eco-warriors-fest-at-dhaka-college.webp"
+  },
+  {
+    id: "campus-cleaning-drive",
+    title: "Campus cleaning drive",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Bags in hand at 8 a.m. — the social service drive that turned a Saturday into a cleaner campus.",
+    tags: ["Volunteer", "Social service", "Campus"],
+    img: "moments/legacy-06-campus-cleaning-drive-social-service.webp"
+  },
+  {
+    id: "eco-warriors-main-event",
+    title: "Eco Warriors main event",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Full house for the Eco Warriors main programme — the room we filled without a single paid promotion.",
+    tags: ["Eco Warriors", "Event", "Campus life"],
+    img: "moments/legacy-07-eco-warriors-main-event-program.webp"
+  },
+  {
+    id: "dccc-fiesta-volunteer-floor",
+    title: "DCCC Fiesta — volunteer floor",
+    place: "Dhaka College Cultural Club",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "On the volunteer floor of the 4th DCCC National Cultural Fiesta, badge on and radio in hand.",
+    tags: ["Festival", "Volunteer", "DCCC"],
+    img: "moments/legacy-08-dccc-national-cultural-fiesta-leadership.webp"
+  },
+  {
+    id: "national-olympiad",
+    title: "National Olympiad event",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "The Olympiad hall before the papers opened — a room full of people who actually like being tested.",
+    tags: ["Olympiad", "Competition", "Dhaka"],
+    img: "moments/legacy-09-national-olympiad-event-moment.webp"
+  },
+  {
+    id: "national-quiz-carnival",
+    title: "National Quiz Carnival",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Quiz carnival morning — buzzers, brackets and the long wait between rounds.",
+    tags: ["Quiz", "Competition", "National"],
+    img: "moments/legacy-10-national-quiz-carnival-competition.webp"
+  },
+  {
+    id: "career-guidance-seminar",
+    title: "Career guidance seminar",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "A career guidance session for the HSC batch — the questions afterwards were better than the talk.",
+    tags: ["Seminar", "Guidance", "HSC"],
+    img: "moments/legacy-11-career-guidance-seminar-event.webp"
+  },
+  {
+    id: "dhaka-college-gallery-moments",
+    title: "Dhaka College gallery moments",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "The whole section packed into one frame after a programme — nobody wanted to leave the room first.",
+    tags: ["Class section", "Friends", "Dhaka College"],
+    img: "moments/legacy-12-dhaka-college-gallery-moments.webp"
+  },
+  {
+    id: "retina-student-reception",
+    title: "RETINA student reception",
+    place: "Jhalakati",
+    date: "2025",
+    year: "2025",
+    cat: "campus",
+    desc: "The RETINA reception stand — invited back to the programme that first put my name on a banner.",
+    tags: ["Reception", "RETINA", "Jhalakati"],
+    img: "moments/legacy-13-retina-student-reception-honor.webp"
+  },
+  {
+    id: "student-reception-programme",
+    title: "Student reception programme",
+    place: "Jhalakati",
+    date: "2025",
+    year: "2025",
+    cat: "campus",
+    desc: "Second year at the same reception, this time as an invited guest rather than a recipient.",
+    tags: ["Reception", "Stage", "Jhalakati"],
+    img: "moments/legacy-14-student-reception-program-highlight.webp"
+  },
+  {
+    id: "campus-life-celebration",
+    title: "Campus life celebration",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "A celebration frame from the campus calendar — the kind of day that makes the commute worth it.",
+    tags: ["Campus life", "Celebration", "Dhaka College"],
+    img: "moments/legacy-15-memorable-campus-life-celebration.webp"
+  },
+  {
+    id: "youth-summit-event",
+    title: "International Youth Summit",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "The International Youth Summit floor — delegates from a dozen institutions in one hall.",
+    tags: ["Youth summit", "Delegates", "Dhaka"],
+    img: "moments/legacy-16-youth-summit-event-moment.webp"
+  },
+  {
+    id: "youth-summit-fahat",
+    title: "Youth Summit with Fahat Bhai",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "Two minutes with Fahat Bhai between sessions — the conversation that made the summit worth attending.",
+    tags: ["Youth summit", "People", "Mentor"],
+    img: "moments/legacy-17-youth-summit-with-fahat-bhai.webp"
+  },
+  {
+    id: "youth-summit-treasure-hunt",
+    title: "Youth Summit — treasure hunt team",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "The treasure hunt team after the last checkpoint — tired, loud and unbeaten.",
+    tags: ["Youth summit", "Team", "Treasure hunt"],
+    img: "moments/legacy-18-youth-summit-with-treasure-hunt-team.webp"
+  },
+  {
+    id: "youth-summit-blue-jence",
+    title: "Youth Summit with Blue Jence",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "With the Blue Jence crew on the summit floor — the team that made the queue feel short.",
+    tags: ["Youth summit", "Team", "Dhaka"],
+    img: "moments/legacy-19-youth-summit-with-blue-jence.webp"
+  },
+  {
+    id: "youth-summit-stage",
+    title: "Youth Summit stage",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "Certificates on the summit stage — the frame that closed three days of coordination.",
+    tags: ["Youth summit", "Stage", "Recognition"],
+    img: "moments/legacy-20-youth-summit-stage-highlight.webp"
+  },
+  {
+    id: "summit-speaking-session",
+    title: "Speaking at the summit",
+    place: "Dhaka",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "At the mic during the summit sessions — the first time I spoke to a room that size without notes.",
+    tags: ["Youth summit", "Speaker", "Stage"],
+    img: "moments/legacy-23-summit-speaking-session.webp"
+  },
+  {
+    id: "dccc-volunteer-moment",
+    title: "DCCC volunteer moment",
+    place: "Dhaka College Cultural Club",
+    date: "2026",
+    year: "2026",
+    cat: "summit",
+    desc: "The volunteer floor mid-festival — radios, water bottles and a floor that never fully emptied.",
+    tags: ["DCCC", "Volunteer", "Festival"],
+    img: "moments/legacy-24-dccc-volunteer-moment.webp"
+  },
+  {
+    id: "moment-with-shibir-leader",
+    title: "A moment with the Shibir leader",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "people",
+    desc: "An unexpected conversation at the college gate that turned into one of the year's better photographs.",
+    tags: ["People", "Dhaka College", "Candid"],
+    img: "moments/legacy-25-moment-with-shibir-leader.webp"
+  },
+  {
+    id: "golden-era-hall",
+    title: "Golden Era at Dhaka College",
+    place: "International Hall, Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Hall entrance, the field at dusk and the old brick arch — the four frames that sum up a year in Room 328.",
+    tags: ["International Hall", "Room 328", "Friends"],
+    img: "moments/extra-01-golden-era-hall.webp"
+  },
+  {
+    id: "room-328",
+    title: "Room 328 — my White House",
+    place: "International Hall, Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Desk, shelf, kettle and a fan that only works on setting three. Everything on this site was built here.",
+    tags: ["Room 328", "Hall life", "Workspace"],
+    img: "moments/extra-02-room-328.webp"
+  },
+  {
+    id: "brotherhood-madrasah",
+    title: "Brotherhood at N.S. Kamil",
+    place: "Jhalakati N.S. Kamil Madrasah",
+    date: "2025",
+    year: "2025",
+    cat: "people",
+    desc: "Four years of dormitory life in one collage — the classmates who became brothers.",
+    tags: ["Madrasah", "Dakhil", "Friends"],
+    img: "moments/extra-03-brotherhood-madrasah.webp"
+  },
+  {
+    id: "abbu",
+    title: "My superhero — Abbu",
+    place: "Rajapur, Jhalakati",
+    date: "2026",
+    year: "2026",
+    cat: "people",
+    desc: "The one person who never asked what a portfolio was, and still told everyone about it.",
+    tags: ["Family", "Home", "Rajapur"],
+    img: "moments/extra-04-abbu.webp"
+  },
+  {
+    id: "travel-tours",
+    title: "Travel & tours",
+    place: "Bangladesh",
+    date: "2026",
+    year: "2026",
+    cat: "campus",
+    desc: "Hill tracks and open fields — the trips that reset the year whenever the work got loud.",
+    tags: ["Travel", "Bangladesh", "Hills"],
+    img: "moments/extra-05-travel-tours.webp"
+  },
+  {
+    id: "portrait-dc",
+    title: "A brilliant guy from DC",
+    place: "Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "portrait",
+    desc: "Campus portrait from the first month at Dhaka College — before any of the badges.",
+    tags: ["Portrait", "Dhaka College", "2026"],
+    img: "moments/extra-06-portrait-dc.webp"
+  },
+  {
+    id: "go-to-team",
+    title: "My go-to team",
+    place: "International Hall, Dhaka College",
+    date: "2026",
+    year: "2026",
+    cat: "people",
+    desc: "The people I call first when something has to be built, moved or fixed by tomorrow.",
+    tags: ["Friends", "Hall life", "Team"],
+    img: "moments/extra-07-go-to-team.webp"
+  }
+];
+
+/* ============================================================
+   2. CATEGORY LABELS  (rename or reorder the filter chips here)
+   ============================================================ */
+const CATS = [
+  ["all", "All"],
+  ["ambassador", "Campus ambassador"],
+  ["summit", "Summits"],
+  ["campus", "Campus life"],
+  ["people", "People"],
+  ["portrait", "Portraits"]
+];
+const CAT_LABEL = Object.fromEntries(CATS);
+
+/* ============================================================
+   3. SMALL HELPERS
+   ============================================================ */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const pad = n => String(n).padStart(2, "0");
+
+function safeImg(el, item, useFallback) {
+  el.onerror = null;
+  el.src = item.img;
+  el.onerror = () => {
+    if (useFallback && item.fallback) {
+      el.onerror = null;
+      el.src = item.fallback;
     }
-  </script>
+  };
+}
+
+/* ============================================================
+   4. THEME
+   ============================================================ */
+const root = document.documentElement;
+const themeBtn = $("#themeBtn");
+const themeIcon = $("#themeIcon");
+const SUN = '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/>';
+const MOON = '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>';
+
+function setTheme(t) {
+  root.setAttribute("data-theme", t);
+  themeIcon.innerHTML = t === "light" ? MOON : SUN;
+  themeBtn.setAttribute("aria-label", t === "light" ? "Switch to dark theme" : "Switch to light theme");
+  try { localStorage.setItem("musa-cred-theme", t); } catch (e) {}
+}
+let savedTheme = "dark";
+try { savedTheme = localStorage.getItem("musa-cred-theme") || "dark"; } catch (e) {}
+setTheme(savedTheme);
+themeBtn.addEventListener("click", () => setTheme(root.getAttribute("data-theme") === "light" ? "dark" : "light"));
+
+/* ============================================================
+   5. RENDER — SPOTLIGHT
+   ============================================================ */
+const spotGrid = $("#spotGrid");
+spotGrid.innerHTML = MOMENTS.filter(c => c.featured).map((c, i) => `
+  <button class="spot" type="button" data-open="${c.id}" data-reveal style="transition-delay:${i * 70}ms" aria-label="Open ${c.title}">
+    <span class="spot-media">
+      <span class="spot-flag">${c.flag}</span>
+      <img src="${c.img}" data-fallback="${c.fallback || ""}" alt="${c.title}" loading="${i === 0 ? "eager" : "lazy"}" decoding="async">
+    </span>
+    <span class="spot-body">
+      <span class="spot-type">${CAT_LABEL[c.cat]} · ${c.year}</span>
+      <span class="spot-title">${c.title}</span>
+      <span class="spot-issuer">${c.place}</span>
+      <span class="spot-foot"><span>${c.date}</span><span class="go">Open frame ↗</span></span>
+    </span>
+  </button>
+`).join("");
+
+$$(".spot img").forEach(img => {
+  const item = MOMENTS.find(c => c.id === img.closest(".spot").dataset.open);
+  safeImg(img, item, true);
+});
+
+/* ============================================================
+   6. RENDER — FILTERS + GRID
+   ============================================================ */
+const grid = $("#grid");
+const chipsEl = $("#chips");
+const qInput = $("#q");
+const countText = $("#countText");
+const state = { cat: "all", q: "" };
+
+function buildChips() {
+  chipsEl.innerHTML = CATS.map(([key, label]) => {
+    const n = key === "all" ? MOMENTS.length : MOMENTS.filter(c => c.cat === key).length;
+    if (n === 0) return "";
+    return `<button class="chip${state.cat === key ? " active" : ""}" type="button" data-cat="${key}">${label}<span>${n}</span></button>`;
+  }).join("");
+}
+
+function matches(c) {
+  if (state.cat !== "all" && c.cat !== state.cat) return false;
+  if (!state.q) return true;
+  const hay = `${c.title} ${c.place} ${c.date} ${c.year} ${c.tags.join(" ")} ${CAT_LABEL[c.cat]}`.toLowerCase();
+  return hay.includes(state.q);
+}
+
+function cardHTML(c, i) {
+  return `
+  <article class="card" data-reveal style="transition-delay:${Math.min(i, 8) * 45}ms">
+    <button class="card-main" type="button" data-open="${c.id}" aria-label="Open ${c.title}">
+      <span class="card-media">
+        ${c.featured ? '<span class="card-star" title="Spotlight document">★</span>' : ""}
+        <img src="${c.img}" data-fallback="${c.fallback || ""}" alt="${c.title}" loading="lazy" decoding="async">
+      </span>
+      <span class="card-body">
+        <span class="card-type">${CAT_LABEL[c.cat]}<span class="yr">${c.year}</span></span>
+        <span class="card-title">${c.title}</span>
+        <span class="card-issuer">${c.place}</span>
+      </span>
+    </button>
+    <div class="card-foot">
+      <span class="tags">${c.tags.slice(0, 2).map(t => `<span class="tag">${t}</span>`).join("")}</span>
+      ${c.verify
+        ? `<a class="verify-link" href="${c.verify}" target="_blank" rel="noopener" aria-label="Verify ${c.title} online">Verify ↗</a>`
+        : `<span class="doc">${c.date}</span>`}
+    </div>
+  </article>`;
+}
+
+function render() {
+  const list = MOMENTS.filter(matches);
+  countText.textContent = `${list.length} ${list.length === 1 ? "photograph" : "photographs"}`;
+  grid.innerHTML = list.length
+    ? list.map(cardHTML).join("")
+    : `<div class="empty"><b>Nothing here yet.</b><p>No frame matches “${state.q}”.</p><button class="btn" type="button" id="clearBtn">Clear filters</button></div>`;
+
+  $$(".card img").forEach(img => {
+    const item = MOMENTS.find(c => c.id === img.closest(".card-main").dataset.open);
+    safeImg(img, item, true);
+  });
+  $$(".card").forEach(el => reveal.observe(el));
+  const clear = $("#clearBtn");
+  if (clear) clear.addEventListener("click", () => { state.cat = "all"; state.q = ""; qInput.value = ""; buildChips(); render(); });
+}
+
+chipsEl.addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (!chip) return;
+  state.cat = chip.dataset.cat;
+  buildChips();
+  render();
+});
+
+let qTimer;
+qInput.addEventListener("input", () => {
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => {
+    state.q = qInput.value.trim().toLowerCase();
+    // typing searches the whole archive, not just the active chip
+    if (state.q && state.cat !== "all") {
+      state.cat = "all";
+      buildChips();
+    }
+    render();
+  }, 110);
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== qInput) {
+    e.preventDefault();
+    qInput.focus();
+  }
+});
+
+/* ============================================================
+   7. REVEAL ON SCROLL
+   ============================================================ */
+const reveal = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("in"); reveal.unobserve(en.target); }
+  });
+}, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+
+$$("[data-reveal]").forEach(el => reveal.observe(el));
+
+/* ============================================================
+   8. LIGHTBOX
+   ============================================================ */
+const lb = $("#lb");
+const lbImg = $("#lbImg");
+const lbCat = $("#lbCat");
+const lbTitle = $("#lbTitle");
+const lbIssuer = $("#lbIssuer");
+const lbDesc = $("#lbDesc");
+const lbTags = $("#lbTags");
+const lbDate = $("#lbDate");
+const lbType = $("#lbType");
+const lbVerify = $("#lbVerify");
+const lbOpen = $("#lbOpen");
+const lbDl = $("#lbDl");
+const lbCount = $("#lbCount");
+const lbCopy = $("#lbCopy");
+let view = [];
+let index = 0;
+let lastFocus = null;
+
+function currentItem() { return view[index]; }
+
+function setHash(hash) {
+  try { history.replaceState(null, "", hash); } catch (e) { /* file:// */ }
+}
+
+function paint() {
+  const c = currentItem();
+  if (!c) return;
+  lbCat.textContent = `${CAT_LABEL[c.cat]}${c.featured ? " · Spotlight" : ""}`;
+  lbTitle.textContent = c.title;
+  lbIssuer.textContent = c.place;
+  lbDesc.textContent = c.desc;
+  lbTags.innerHTML = c.tags.map(t => `<span class="lb-tag">${t}</span>`).join("");
+  lbDate.textContent = c.date;
+  lbType.textContent = CAT_LABEL[c.cat];
+  lbCount.textContent = `${pad(index + 1)} / ${pad(view.length)}`;
+  lbImg.alt = c.title;
+  safeImg(lbImg, c, true);
+  lbOpen.href = c.img;
+  lbOpen.hidden = false;
+  lbDl.href = c.img;
+  lbDl.setAttribute("download", c.id + "." + (c.img.split(".").pop() || "jpg"));
+  if (c.verify) {
+    lbVerify.href = c.verify;
+    lbVerify.hidden = false;
+  } else {
+    lbVerify.hidden = true;
+  }
+  $("#lbPrev").disabled = index === 0;
+  $("#lbNext").disabled = index === view.length - 1;
+}
+
+function openById(id) {
+  let list = MOMENTS.filter(matches);
+  let i = list.findIndex(c => c.id === id);
+  if (i === -1) {
+    // deep link to something hidden by the current filter — reset and try again
+    state.cat = "all"; state.q = ""; qInput.value = ""; buildChips(); render();
+    list = MOMENTS.slice();
+    i = list.findIndex(c => c.id === id);
+  }
+  if (i === -1) return;
+  view = list;
+  index = i;
+  paint();
+  lastFocus = document.activeElement;
+  lb.classList.add("open");
+  lb.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+  setHash("#" + id);
+  $(".lb-close").focus({ preventScroll: true });
+}
+
+function closeLb() {
+  lb.classList.remove("open");
+  lb.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+  setHash(location.pathname + location.search);
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+
+function step(dir) {
+  const next = index + dir;
+  if (next < 0 || next >= view.length) return;
+  index = next;
+  paint();
+  setHash("#" + currentItem().id);
+}
+
+document.addEventListener("click", e => {
+  const opener = e.target.closest("[data-open]");
+  if (opener) { openById(opener.dataset.open); return; }
+  if (e.target.closest("[data-close]")) closeLb();
+});
+
+$("#lbPrev").addEventListener("click", () => step(-1));
+$("#lbNext").addEventListener("click", () => step(1));
+
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") step(-1);
+  if (e.key === "ArrowRight") step(1);
+});
+
+// touch swipe
+let touchX = null;
+lb.addEventListener("touchstart", e => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+lb.addEventListener("touchend", e => {
+  if (touchX === null) return;
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 55) step(dx > 0 ? -1 : 1);
+  touchX = null;
+}, { passive: true });
+
+function pageURL() {
+  const base = location.href.split("#")[0];
+  return base + "#" + currentItem().id;
+}
+
+lbCopy.addEventListener("click", async () => {
+  const text = pageURL();
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (err) {
+    const ta = document.createElement("textarea");
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    document.execCommand("copy"); ta.remove();
+  }
+  const old = lbCopy.textContent;
+  lbCopy.textContent = "Copied ✓";
+  setTimeout(() => { lbCopy.textContent = old; }, 1600);
+});
+
+lbShare.addEventListener("click", async () => {
+  const c = currentItem();
+  const data = { title: `${c.title} — Mahbubur Rahman Musa`, text: c.place, url: pageURL() };
+  if (navigator.share) {
+    try { await navigator.share(data); } catch (err) {}
+  } else {
+    lbCopy.click();
+  }
+});
+
+/* ============================================================
+   9. BOOT
+   ============================================================ */
+const statTotal = $('[data-stat="total"]');
+
+
+if (statTotal) statTotal.textContent = MOMENTS.length;
+
+
+
+buildChips();
+render();
+
+// open a deep-linked document (…certificates.html#iyiis-treasure-2026)
+if (location.hash.length > 1) {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (MOMENTS.some(c => c.id === id)) setTimeout(() => openById(id), 120);
+}
+window.addEventListener("hashchange", () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id) openById(id);
+});
+
+// keep the header border in sync with scroll
+const header = $("#siteHeader");
+const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 12);
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+</script>
 </body>
 </html>

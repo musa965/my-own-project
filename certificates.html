@@ -109,11 +109,12 @@ h1,h2,h3,h4{font-weight:700;line-height:1.05}
 .site-header.scrolled{border-bottom-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex:0 0 auto}
-.brand-mark{
-  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
-  background:var(--accent);color:#0a0a0c;font-family:var(--serif);font-size:20px;
-  line-height:1;padding-bottom:3px;box-shadow:0 0 22px var(--accent-soft);
+.brand-avatar{
+  width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 34px;
+  border:1px solid var(--line);box-shadow:0 0 0 3px var(--accent-soft);
+  transition:box-shadow .25s,border-color .25s;
 }
+.brand:hover .brand-avatar{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
 .brand-text{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.02em;line-height:1.05}
 .brand-text .accent{color:var(--accent)}
 .brand-text small{display:block;font-family:var(--mono);font-size:8px;font-weight:400;letter-spacing:2.2px;color:var(--dim);margin-top:3px}
@@ -408,15 +409,36 @@ h1,h2,h3,h4{font-weight:700;line-height:1.05}
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:0 0 auto}
 }
+
+/* ---- always-there way back to the portfolio ---- */
+.back-float{
+  position:fixed;left:18px;bottom:18px;z-index:95;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 16px 11px 14px;border-radius:999px;
+  font-family:var(--mono);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;
+  background:color-mix(in srgb,var(--surface) 86%,transparent);
+  border:1px solid var(--line);color:var(--text);text-decoration:none;
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  box-shadow:0 18px 40px -22px rgba(0,0,0,.85);
+  transition:border-color .2s,color .2s,transform .2s;
+}
+.back-float svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.back-float:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+@media (max-width:600px){.back-float{left:12px;bottom:12px;padding:10px 14px 10px 12px;font-size:9px;letter-spacing:1.2px}}
+@media print{.back-float{display:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#archive">Skip to the archive</a>
+<a class="skip" href="#archive">
+<a class="back-float" href="index.html" aria-label="Back to the portfolio">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Portfolio
+</a>
+Skip to the archive</a>
 
 <header class="site-header" id="siteHeader">
   <div class="container nav">
     <a class="brand" href="#top" aria-label="Musa — top of page">
-      <span class="brand-mark">M</span>
+      <img class="brand-avatar" src="avatar.webp" alt="Mahbubur Rahman Musa" width="34" height="34" loading="eager" decoding="async">
       <span class="brand-text">musa<span class="accent">.</span><small>CREDENTIALS — 2026</small></span>
     </a>
     <nav class="nav-links" aria-label="Page sections">
@@ -429,7 +451,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.05}
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme">
         <svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true"></svg>
       </button>
-      <a class="nav-ext" href="https://musa965.github.io/my-own-project/" target="_blank" rel="noopener">Portfolio ↗</a>
+      <a class="nav-ext" href="index.html">&larr; Portfolio</a>
     </div>
   </div>
 </header>
@@ -572,7 +594,7 @@ h1,h2,h3,h4{font-weight:700;line-height:1.05}
   <div class="container foot">
     <span>© 2026 Mahbubur Rahman Musa · Room 328, International Hall, Dhaka College</span>
     <span class="foot-links">
-      <a href="https://musa965.github.io/my-own-project/">Portfolio</a>
+      <a href="">Portfolio</a>
       <a href="https://github.com/musa965" target="_blank" rel="noopener">GitHub</a>
       <a href="mailto:mahbuburrahmanmusa99@gmail.com">Email</a>
     </span>
