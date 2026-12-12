@@ -239,29 +239,16 @@
     </div>
 
    <div class="cv-cards">
-  <article class="cv-card" data-reveal>
-    <span class="cv-tag" data-i18n="cv.a.tag">Master CV · ATS · one page</span>
-    <h3 data-i18n="cv.a.name">Applicant Tracking CV</h3>
-    <p data-i18n="cv.a.desc">The master CV — plain text, single page, no columns. Built to pass automated screening before a human ever opens it.</p>
-    <div class="cv-actions">
-      <a class="cv-btn solid" href="cv-ats.pdf" target="_blank" rel="noopener" data-i18n="cv.view">View</a>
-      <a class="cv-btn" href="cv-ats.pdf" download="Mahbubur-Rahman-Musa-ATS-CV.pdf" data-i18n="cv.dl">Download PDF</a>
-      <button type="button" class="cv-btn" onclick="openAndPrintCv('cv-ats.pdf')" data-i18n="cv.print">Print</button>
-    </div>
-  </article>
-</div>
-
-<script>
-function openAndPrintCv(pdfUrl) {
-  const win = window.open(pdfUrl, '_blank', 'noopener');
-  if (win) {
-    win.addEventListener('load', () => {
-      win.focus();
-      win.print();
-    });
-  }
-}
-</script>
+      <article class="cv-card" data-reveal>
+        <span class="cv-tag" data-i18n="cv.a.tag">Master CV · ATS · one page</span>
+        <h3 data-i18n="cv.a.name">Applicant Tracking CV</h3>
+        <p data-i18n="cv.a.desc">The master CV — plain text, single page, no columns. Built to pass automated screening before a human ever opens it.</p>
+        <div class="cv-actions">
+          <a class="cv-btn solid" href="cv.html" data-i18n="cv.view">View</a>
+          <a class="cv-btn" href="cv-ats.pdf" download data-i18n="cv.dl">Download PDF</a>
+          <a class="cv-btn" href="cv-ats.pdf" target="_blank" rel="noopener" data-i18n="cv.print">Print</a>
+        </div>
+      </article>
 
       <article class="cv-card" data-reveal>
         <span class="cv-tag" data-i18n="cv.b.tag">Detailed · designed</span>
